@@ -169,7 +169,9 @@ function jaAvisado(loja, i, enviados, agora, locais) {
   const k0 = chaveItem(loja, i);
   const t = (k) => (enviados[k] ? Date.parse(enviados[k]) : agora);
   const todas = [...Object.keys(enviados), ...locais].filter((k) => k.startsWith('cupom|' + (loja || '?') + '|'));
-  if (i.codigo) return todas.some((k) => k.startsWith(pre) && agora - t(k) < ttlItem(i) && (k === k0 || !i.valor));
+  // com código: mesma loja + mesmo código + mesmo valor = o mesmo cupom, MESMO que o mínimo/escopo venha diferente no post
+  // (canais escrevem "acima de R$ 129" e "acima de R$ 159" para o mesmo cupom). Sem valor no post novo, o código basta.
+  if (i.codigo) return todas.some((k) => k.startsWith(pre) && agora - t(k) < ttlItem(i) && (!i.valor || k.startsWith(pre + i.valor + '|') || k.split('|')[3] === ''));
   // sem código no post: já foi avisado se existe cupom da mesma loja com a MESMA regra (valor + mínimo), com ou sem código
   const sufixo = '|' + (i.valor || '') + '|' + (i.min || '') + (i.esc ? '|' + semAcento(i.esc).replace(/\W+/g, '').slice(0, 18) : '');
   return todas.some((k) => agora - t(k) < ttlItem(i) && (i.valor ? k.endsWith(sufixo) : k === k0));
@@ -255,6 +257,8 @@ if (require.main === module && process.argv.includes('--teste')) {
   casos.push(['volta seguinte, mesmos posts: nada novo', novos([mk(AMZ, 31), mk(AMZ2, 21), mk(MELI2, 16), mk(SHP2, 9)], env, agora + 60000).length === 0]);
   casos.push(['mesmo código, sem regra no post novo: não repete', novos([mk('Cupom Amazon\nCupom: BLACKSABADO\nhttps://amzn.to/x', 1)], env, agora + 60000).length === 0]);
   casos.push(['mesmo código com OUTRO valor: avisa (cupom diferente)', novos([mk('Cupom Amazon\nR$ 100 OFF acima de R$ 700\nCupom: BLACKSABADO\nhttps://amzn.to/x', 1)], env, agora + 60000).length === 1]);
+  casos.push(['mesmo código e valor, mínimo diferente: não repete', novos([mk('Cupom Amazon\nR$ 230 OFF acima de R$ 1299\nCupom: BLACKSABADO\nhttps://amzn.to/x', 1)], env, agora + 60000).length === 0]);
+  casos.push(['idade máxima: post de 6 min fica de fora com limite de 5 min', novos([mk(SHP2, 6)], {}, agora, 5 / 60).length === 0 && novos([mk(SHP2, 4)], {}, agora, 5 / 60).length === 1]);
   casos.push(['13h depois o mesmo cupom volta: avisa de novo', novos([{ texto: AMZ, data: new Date(agora + 13 * 3600000 - 60000).toISOString(), url: 'x', links: [] }], env, agora + 13 * 3600000).length === 1]);
   casos.push(['post com mais de 4h é ignorado', novos([mk(SHP1, 5 * 60)], {}, agora).length === 0]);
   casos.push(['Shopee só-link repetido em 2 canais = 1 aviso', novos([mk(SHP3, 6), mk('🔥 Cupom Shopee\n✅ Resgate aqui\nhttps://s.shopee.com.br/OUTRO', 5)], {}, agora).length === 1]);

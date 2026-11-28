@@ -404,7 +404,7 @@ const achados = unicos(candidatos, prodAvisados); // tira repostagens do mesmo p
 console.log(msgs.length + ' mensagens lidas, ' + achados.length + ' ofertas novas únicas (<= ' + cfg.maxIdadeHoras + 'h)');
 const msgsWa = achados.length ? mensagens(achados) : [];
 // Cupons soltos (Meli, Shopee, Amazon, AliExpress, Magalu...): um aviso por cupom, com código, valor, mínimo e condições
-const CUPONS_MAX_IDADE_H = 3, CUPONS_MAX_POR_VOLTA = 8;
+const CUPONS_MAX_IDADE_H = 5 / 60, CUPONS_MAX_POR_VOLTA = 8; // só cupom NOVO: no máximo 5 minutos de idade (a leitura é a cada 2s)
 const cuponsNovos = require('./cupons.js').novos(msgs, enviados, agora, CUPONS_MAX_IDADE_H).slice(0, CUPONS_MAX_POR_VOLTA);
 console.log(cuponsNovos.length + ' cupons soltos novos');
 if (dry) { console.log(msgsWa.length ? '\n' + msgsWa.join('\n\n======== (próxima mensagem) ========\n\n') : '(nada novo)'); cuponsNovos.forEach((n) => console.log('\n======== (cupom) ========\n' + require('./cupons.js').mensagem(n))); process.exit(0); }
