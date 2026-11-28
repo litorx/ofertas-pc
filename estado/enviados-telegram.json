@@ -7,20 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "SSD NVMe 2TB",
-      "p": 1147,
-      "tk": [
-        "sata",
-        "disco",
-        "solido",
-        "interno",
-        "lexar",
-        "lnq100x1920",
-        "rnnnu"
-      ],
-      "t": "2026-11-22T22:04:18.401Z"
-    },
-    {
       "pc": "Ryzen 7 5700X",
       "p": 925,
       "tk": [
@@ -2471,6 +2457,21 @@
         "360mm"
       ],
       "t": "2026-11-28T14:01:13.808Z"
+    },
+    {
+      "pc": "RX 7600 8GB",
+      "p": 1679,
+      "tk": [
+        "rx",
+        "7600",
+        "challenger",
+        "pro",
+        "oc",
+        "radeon",
+        "8gb",
+        "gddr6"
+      ],
+      "t": "2026-11-28T17:22:39.924Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2732,5 +2733,6 @@
   "cupom|Shopee|V3SPERABOA|R$ 10|40": "2026-11-28T16:01:56.583Z",
   "cupom|Mercado Livre|ZOQMELI|R$ 20|129": "2026-11-28T16:01:57.657Z",
   "cupom|Amazon|BLACKSABADO|R$ 230|1499": "2026-11-28T16:01:58.719Z",
-  "cupom|Mercado Livre|MODAPROMO|15%|59": "2026-11-28T17:18:29.071Z"
+  "cupom|Mercado Livre|MODAPROMO|15%|59": "2026-11-28T17:18:29.071Z",
+  "RX 7600 8GB|1679": "2026-11-28T17:22:39.924Z"
 }
