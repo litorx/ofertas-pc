@@ -8,20 +8,6 @@
   "_prod": [
     {
       "pc": "Fonte 650W",
-      "p": 166,
-      "tk": [
-        "fonte",
-        "husky",
-        "sledger",
-        "650w",
-        "80",
-        "plus",
-        "bronze"
-      ],
-      "t": "2026-11-23T05:39:59.143Z"
-    },
-    {
-      "pc": "Fonte 650W",
       "p": 199,
       "tk": [
         "fonte",
@@ -2477,6 +2463,15 @@
         "35v"
       ],
       "t": "2026-11-29T03:55:39.989Z"
+    },
+    {
+      "pc": "Ryzen 5 5600X",
+      "p": 700,
+      "tk": [
+        "ryzen",
+        "5600x"
+      ],
+      "t": "2026-11-29T13:32:30.887Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2771,5 +2766,6 @@
   "cupom|Mercado Livre|COMMELI25|25%|": "2026-11-29T13:03:41.533Z",
   "cupom|Mercado Livre|VALEAPENANOMELI25|25%|": "2026-11-29T13:03:41.533Z",
   "cupom|Mercado Livre|CUPOMDOML30|30%|": "2026-11-29T13:03:41.533Z",
-  "cupom|Mercado Livre|PROMOFLASH15|15%|": "2026-11-29T13:04:03.384Z"
+  "cupom|Mercado Livre|PROMOFLASH15|15%|": "2026-11-29T13:04:03.384Z",
+  "Ryzen 5 5600X|700": "2026-11-29T13:32:30.887Z"
 }
