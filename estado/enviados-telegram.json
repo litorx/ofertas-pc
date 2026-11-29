@@ -2753,7 +2753,7 @@
   "cupom|Mercado Livre||R$ 50|199": "2026-11-28T22:05:35.514Z",
   "cupom|Mercado Livre||R$ 50|": "2026-11-28T22:05:35.514Z",
   "cupom|Shopee|AUTOEMOTO|R$ 80|599": "2026-11-29T00:57:23.334Z",
-  "cupom|Mercado Livre|||": "2026-11-29T21:11:15.538Z",
+  "cupom|Mercado Livre|||": "2026-11-29T21:55:39.230Z",
   "cupom|Mercado Livre|5VZMELI|R$ 40|199": "2026-11-29T03:00:24.826Z",
   "cupom|Mercado Livre|MELIHOE|10%|199": "2026-11-29T12:00:38.691Z",
   "cupom|Mercado Livre|CCOMELI|15%|199": "2026-11-29T12:00:38.691Z",
@@ -2797,5 +2797,8 @@
   "cupom|Mercado Livre|PROMOCERTAML|30%|": "2026-11-29T20:57:48.598Z",
   "cupom|Amazon|BLACK60OFF|R$ 60|399": "2026-11-29T21:00:30.099Z",
   "cupom|Amazon|DOMINGO15OFF|R$ 15|60": "2026-11-29T21:00:31.189Z",
-  "cupom|Amazon|15OFFDOMINGO|R$ 15|60": "2026-11-29T21:30:51.787Z"
+  "cupom|Amazon|15OFFDOMINGO|R$ 15|60": "2026-11-29T21:30:51.787Z",
+  "cupom|Mercado Livre||R$ 30|199": "2026-11-29T21:55:37.054Z",
+  "cupom|Mercado Livre||R$ 60|399": "2026-11-29T21:55:37.054Z",
+  "cupom|Mercado Livre||R$ 150|999": "2026-11-29T21:55:37.054Z"
 }
