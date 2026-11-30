@@ -8,19 +8,6 @@
   "_prod": [
     {
       "pc": "Placa-mãe B550 / B550M",
-      "p": 449.99,
-      "tk": [
-        "maxsun",
-        "b550m",
-        "ms",
-        "terminator",
-        "chipset",
-        "b550"
-      ],
-      "t": "2026-11-23T19:25:19.810Z"
-    },
-    {
-      "pc": "Placa-mãe B550 / B550M",
       "p": 611,
       "tk": [
         "asus",
@@ -2461,6 +2448,16 @@
         "512gb"
       ],
       "t": "2026-11-30T14:12:35.019Z"
+    },
+    {
+      "pc": "SSD SATA 1TB",
+      "p": 529,
+      "tk": [
+        "kootion",
+        "sata",
+        "1tb"
+      ],
+      "t": "2026-11-30T14:45:52.571Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2844,5 +2841,6 @@
   "cupom|AliExpress|IFPZBMHO||": "2026-11-30T14:42:56.693Z",
   "cupom|AliExpress|AFFBF04||": "2026-11-30T14:42:56.693Z",
   "cupom|AliExpress|BLACK155||": "2026-11-30T14:42:56.693Z",
-  "cupom|AliExpress|BLACKAE4||": "2026-11-30T14:42:56.693Z"
+  "cupom|AliExpress|BLACKAE4||": "2026-11-30T14:42:56.693Z",
+  "SSD SATA 1TB|529": "2026-11-30T14:45:52.571Z"
 }
