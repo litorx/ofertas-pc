@@ -7,23 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Fonte 650W",
-      "p": 229,
-      "tk": [
-        "fonte",
-        "msi",
-        "mag",
-        "bn65a",
-        "650w",
-        "80",
-        "plus",
-        "bronze",
-        "pfc",
-        "ativo"
-      ],
-      "t": "2026-11-23T12:58:34.567Z"
-    },
-    {
       "pc": "Fonte 750W",
       "p": 229,
       "tk": [
@@ -2471,6 +2454,17 @@
         "kootion"
       ],
       "t": "2026-11-30T01:07:41.829Z"
+    },
+    {
+      "pc": "SSD NVMe 512GB",
+      "p": 332,
+      "tk": [
+        "unidade",
+        "estado",
+        "solido",
+        "interna"
+      ],
+      "t": "2026-11-30T07:01:40.536Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2805,7 +2799,7 @@
   "cupom|Amazon|DOMINGO150|R$ 150|999": "2026-11-29T22:04:53.282Z",
   "cupom|Amazon|15DOMINGO|R$ 15|60": "2026-11-29T22:10:10.268Z",
   "cupom|Amazon|OLHAOESPORTE|R$ 70|500": "2026-11-29T22:54:08.954Z",
-  "SSD NVMe 512GB|332": "2026-11-29T23:01:28.603Z",
+  "SSD NVMe 512GB|332": "2026-11-30T07:01:40.536Z",
   "cupom|Mercado Livre|MUITOBARATO|25%|": "2026-11-29T23:07:40.945Z",
   "cupom|Mercado Livre|SEUCUPOM|25%|": "2026-11-30T00:00:56.853Z",
   "cupom|Mercado Livre|VEMDECUPOM|25%|": "2026-11-30T00:16:36.296Z",
