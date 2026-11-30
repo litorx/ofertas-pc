@@ -7,15 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Ryzen 7 5700X",
-      "p": 873,
-      "tk": [
-        "ryzen",
-        "5700x"
-      ],
-      "t": "2026-11-23T15:07:55.697Z"
-    },
-    {
       "pc": "Placa-mãe B550 / B550M",
       "p": 609.99,
       "tk": [
@@ -2465,6 +2456,18 @@
         "ecc"
       ],
       "t": "2026-11-30T13:05:59.117Z"
+    },
+    {
+      "pc": "SSD NVMe 512GB",
+      "p": 331,
+      "tk": [
+        "netac",
+        "nv3000",
+        "500gb",
+        "gen3",
+        "valor"
+      ],
+      "t": "2026-11-30T13:36:57.516Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2829,5 +2832,12 @@
   "cupom|AliExpress|AFFBF01||": "2026-11-30T13:06:00.246Z",
   "cupom|AliExpress|BLACKAE1||": "2026-11-30T13:06:00.246Z",
   "cupom|AliExpress|BLACKAE2||": "2026-11-30T13:06:01.339Z",
-  "cupom|AliExpress|AFFBF02||": "2026-11-30T13:06:01.339Z"
+  "cupom|AliExpress|AFFBF02||": "2026-11-30T13:06:01.339Z",
+  "SSD NVMe 512GB|331": "2026-11-30T13:36:57.516Z",
+  "cupom|AliExpress|CUSUNVME01||": "2026-11-30T13:36:58.613Z",
+  "cupom|AliExpress|AFFBF03||": "2026-11-30T13:36:58.613Z",
+  "cupom|AliExpress|IFPGOPQQ||": "2026-11-30T13:36:59.712Z",
+  "cupom|AliExpress|NETAC1||": "2026-11-30T13:37:00.799Z",
+  "cupom|AliExpress|BLACKAE3||": "2026-11-30T13:37:00.799Z",
+  "cupom|AliExpress|IFPX4CDQ||": "2026-11-30T13:37:00.799Z"
 }
