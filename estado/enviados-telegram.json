@@ -7,18 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "SSD NVMe 512GB",
-      "p": 322,
-      "tk": [
-        "cusu",
-        "512gb",
-        "cv3500q",
-        "gen3",
-        "valor"
-      ],
-      "t": "2026-11-24T21:29:22.737Z"
-    },
-    {
       "pc": "Placa-mãe B550 / B550M",
       "p": 532,
       "tk": [
@@ -2464,6 +2452,18 @@
         "m2"
       ],
       "t": "2026-12-01T21:20:17.726Z"
+    },
+    {
+      "pc": "SSD NVMe 512GB",
+      "p": 313,
+      "tk": [
+        "cusu",
+        "512gb",
+        "cv3500q",
+        "gen3",
+        "valor"
+      ],
+      "t": "2026-12-01T22:04:41.717Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2832,7 +2832,7 @@
   "SSD NVMe 512GB|331": "2026-11-30T13:36:57.516Z",
   "cupom|AliExpress|CUSUNVME01||": "2026-11-30T13:36:58.613Z",
   "cupom|AliExpress|AFFBF03||": "2026-12-01T12:43:58.389Z",
-  "cupom|AliExpress|IFPGOPQQ||": "2026-11-30T13:36:59.712Z",
+  "cupom|AliExpress|IFPGOPQQ||": "2026-12-01T22:04:42.818Z",
   "cupom|AliExpress|NETAC1||": "2026-11-30T13:37:00.799Z",
   "cupom|AliExpress|BLACKAE3||": "2026-11-30T13:37:00.799Z",
   "cupom|AliExpress|IFPX4CDQ||": "2026-11-30T13:37:00.799Z",
@@ -2939,5 +2939,6 @@
   "cupom|Shopee||R$ 100|": "2026-12-01T20:57:07.136Z",
   "cupom|Shopee||50%||categorias": "2026-12-01T20:57:07.136Z",
   "SSD NVMe 512GB|324": "2026-12-01T21:20:17.726Z",
-  "cupom|?|SACDUFRIO200|R$ 200||produtosdalojadufr": "2026-12-01T21:38:07.764Z"
+  "cupom|?|SACDUFRIO200|R$ 200||produtosdalojadufr": "2026-12-01T21:38:07.764Z",
+  "SSD NVMe 512GB|313": "2026-12-01T22:04:41.717Z"
 }
