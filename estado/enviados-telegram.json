@@ -8,18 +8,6 @@
   "_prod": [
     {
       "pc": "Placa-mãe B550 / B550M",
-      "p": 572,
-      "tk": [
-        "asus",
-        "tuf",
-        "b550m",
-        "plus",
-        "rgb"
-      ],
-      "t": "2026-11-24T15:17:02.546Z"
-    },
-    {
-      "pc": "Placa-mãe B550 / B550M",
       "p": 449,
       "tk": [
         "maxsun",
@@ -2467,6 +2455,16 @@
         "16"
       ],
       "t": "2026-12-01T08:23:02.296Z"
+    },
+    {
+      "pc": "SSD SATA 512GB",
+      "p": 241,
+      "tk": [
+        "walram",
+        "512gb",
+        "valor"
+      ],
+      "t": "2026-12-01T12:43:57.375Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2834,7 +2832,7 @@
   "cupom|AliExpress|AFFBF02||": "2026-11-30T13:06:01.339Z",
   "SSD NVMe 512GB|331": "2026-11-30T13:36:57.516Z",
   "cupom|AliExpress|CUSUNVME01||": "2026-11-30T13:36:58.613Z",
-  "cupom|AliExpress|AFFBF03||": "2026-11-30T13:36:58.613Z",
+  "cupom|AliExpress|AFFBF03||": "2026-12-01T12:43:58.389Z",
   "cupom|AliExpress|IFPGOPQQ||": "2026-11-30T13:36:59.712Z",
   "cupom|AliExpress|NETAC1||": "2026-11-30T13:37:00.799Z",
   "cupom|AliExpress|BLACKAE3||": "2026-11-30T13:37:00.799Z",
@@ -2926,5 +2924,6 @@
   "cupom|Mercado Livre|RODALIVRE|8%|129": "2026-12-01T12:01:39.036Z",
   "cupom|Shopee||8%||pix": "2026-12-01T12:08:10.817Z",
   "cupom|Mercado Livre|DESCONTOJUSTO|25%|": "2026-12-01T12:24:30.141Z",
-  "cupom|Amazon||20%|": "2026-12-01T12:39:47.850Z"
+  "cupom|Amazon||20%|": "2026-12-01T12:39:47.850Z",
+  "SSD SATA 512GB|241": "2026-12-01T12:43:57.375Z"
 }
