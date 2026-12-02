@@ -7,19 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "SSD NVMe 2TB",
-      "p": 1660,
-      "tk": [
-        "2280",
-        "2tb",
-        "pcie",
-        "gen4",
-        "leitura",
-        "7400mb"
-      ],
-      "t": "2026-11-25T10:53:30.648Z"
-    },
-    {
       "pc": "Ryzen 7 5700X",
       "p": 951,
       "tk": [
@@ -2481,6 +2468,19 @@
         "cl16"
       ],
       "t": "2026-12-02T20:25:05.013Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 91,
+      "tk": [
+        "cooler",
+        "mach1",
+        "boreal",
+        "digital",
+        "argb",
+        "120mm"
+      ],
+      "t": "2026-12-02T21:46:32.884Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3014,5 +3014,6 @@
   "cupom|KaBuM|VAL7OFF|7%||coolersselecionado": "2026-12-02T19:51:38.750Z",
   "cupom|KaBuM|NOTEACER10|10%||notebooksseleciona": "2026-12-02T19:51:39.820Z",
   "cupom|Shopee|ULT1M0D0D14|R$ 20|110": "2026-12-02T20:01:27.877Z",
-  "cupom|Mercado Livre|ECONOMIATOTAL|20%|": "2026-12-02T21:11:01.430Z"
+  "cupom|Mercado Livre|ECONOMIATOTAL|20%|": "2026-12-02T21:11:01.430Z",
+  "cooler 120mm|91": "2026-12-02T21:46:32.884Z"
 }
