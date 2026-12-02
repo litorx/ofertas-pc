@@ -85,7 +85,8 @@
     "Mouse 8BitDo Retro R8",
     "Notebook Lenovo IdeaPad Slim 3 15IWC11 Intel Core 5 8GB RAM 512GB SSD Linux",
     "Kindle Paperwhite Signature Edition 32 GB",
-    "cooler 120mm"
+    "cooler 120mm",
+    "Kazan 2"
   ],
   "pecas": [
     {
@@ -648,6 +649,29 @@
       ],
       "exigir": [
         "\\b120mm\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "Kazan 2",
+      "icone": "📦",
+      "rotulo": "KAZAN 2",
+      "teto": 190,
+      "piso": 48,
+      "ancora": "Kazan",
+      "tirar": [],
+      "incluir": [
+        "\\bKazan\\b"
+      ],
+      "exigir": [
+        "\\b2\\b"
       ],
       "excluir": [
         "pc gamer",
