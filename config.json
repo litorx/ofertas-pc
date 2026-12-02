@@ -710,29 +710,6 @@
       ]
     },
     {
-      "nome": "GTA vi",
-      "icone": "📦",
-      "rotulo": "GTA VI",
-      "teto": 300,
-      "piso": 75,
-      "ancora": "GTA",
-      "tirar": [],
-      "incluir": [
-        "\\bGTA\\b"
-      ],
-      "exigir": [
-        "\\bvi\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "Ram DDR4 8GB",
       "icone": "📦",
       "rotulo": "RAM DDR4 8GB",
