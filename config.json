@@ -733,6 +733,30 @@
       ]
     },
     {
+      "nome": "Ram DDR4 8GB",
+      "icone": "📦",
+      "rotulo": "RAM DDR4 8GB",
+      "teto": 350,
+      "piso": 73,
+      "ancora": "Ram",
+      "tirar": [],
+      "incluir": [
+        "\\bRam\\b"
+      ],
+      "exigir": [
+        "\\bDDR4\\b",
+        "\\b8\\s*GB\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
       "nome": "deepcool ag400",
       "icone": "📦",
       "rotulo": "DEEPCOOL AG400",
