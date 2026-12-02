@@ -2819,7 +2819,7 @@
   "cupom|Shopee||R$ 100|999": "2026-12-01T03:00:57.931Z",
   "cupom|Shopee||R$ 50|450": "2026-12-01T03:01:57.858Z",
   "cupom|Shopee||R$ 80|629": "2026-11-30T23:01:26.762Z",
-  "cupom|Shopee||20%|": "2026-12-02T03:01:35.832Z",
+  "cupom|Shopee||20%|": "2026-12-02T12:03:52.635Z",
   "cupom|Shopee|1747|R$ 100|": "2026-11-30T03:44:36.312Z",
   "cupom|Mercado Livre|POUPAMAIS|25%|": "2026-11-30T10:52:19.268Z",
   "Ryzen 7 5700X|905": "2026-11-30T11:41:41.257Z",
@@ -2965,5 +2965,6 @@
   "cupom|Mercado Livre|UPGRADEHOME|8%|199": "2026-12-02T12:00:44.909Z",
   "cupom|Mercado Livre|CASAELUZ|10%|199": "2026-12-02T12:00:44.909Z",
   "cupom|Shopee|40N0C4RR1NH0|R$ 40|199": "2026-12-02T12:00:45.947Z",
-  "cupom|KaBuM|ESQUENTA||": "2026-12-02T12:02:45.974Z"
+  "cupom|KaBuM|ESQUENTA||": "2026-12-02T12:02:45.974Z",
+  "cupom|Shopee||25%||full": "2026-12-02T12:03:52.635Z"
 }
