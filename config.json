@@ -466,30 +466,6 @@
       ]
     },
     {
-      "nome": "Ryzen 5 5600",
-      "icone": "📦",
-      "rotulo": "RYZEN 5 5600",
-      "teto": 800,
-      "piso": 213,
-      "ancora": "Ryzen",
-      "tirar": [],
-      "incluir": [
-        "\\bRyzen\\b"
-      ],
-      "exigir": [
-        "\\b5\\b",
-        "\\b5600\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "8 GB DDR4-3200",
       "icone": "📦",
       "rotulo": "8 GB DDR4-3200",
