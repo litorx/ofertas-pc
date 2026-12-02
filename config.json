@@ -617,31 +617,6 @@
       ]
     },
     {
-      "nome": "Colorful RTX 5060 8GB",
-      "icone": "📦",
-      "rotulo": "COLORFUL RTX 5060 8GB",
-      "teto": 2850,
-      "piso": 713,
-      "ancora": "Colorful",
-      "tirar": [],
-      "incluir": [
-        "\\bColorful\\b"
-      ],
-      "exigir": [
-        "\\bRTX\\b",
-        "\\b5060\\b",
-        "\\b8\\s*GB\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "Ryzen 7 5700X3D",
       "icone": "📦",
       "rotulo": "RYZEN 7 5700X3D",
