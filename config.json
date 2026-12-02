@@ -562,34 +562,6 @@
       ]
     },
     {
-      "nome": "intel Arc B580 12GB GDDR6 Maxsun Milestone",
-      "icone": "📦",
-      "rotulo": "INTEL ARC B580 12GB GDDR6 MAXSUN MILESTONE",
-      "teto": 2400,
-      "piso": 600,
-      "ancora": "intel",
-      "tirar": [],
-      "incluir": [
-        "\\bintel\\b"
-      ],
-      "exigir": [
-        "\\bArc\\b",
-        "\\bB580\\b",
-        "\\b12\\s*GB\\b",
-        "\\bGDDR6\\b",
-        "\\bMaxsun\\b",
-        "\\bMilestone\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "i5-12600K",
       "icone": "📦",
       "rotulo": "I5-12600K",
