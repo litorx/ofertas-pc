@@ -84,7 +84,8 @@
     "8Bitdo Retro Mechanical Keyboard",
     "Mouse 8BitDo Retro R8",
     "Notebook Lenovo IdeaPad Slim 3 15IWC11 Intel Core 5 8GB RAM 512GB SSD Linux",
-    "Kindle Paperwhite Signature Edition 32 GB"
+    "Kindle Paperwhite Signature Edition 32 GB",
+    "cooler 120mm"
   ],
   "pecas": [
     {
@@ -624,6 +625,29 @@
         "\\bEdition\\b",
         "\\b32\\b",
         "\\bGB\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "cooler 120mm",
+      "icone": "📦",
+      "rotulo": "COOLER 120MM",
+      "teto": 120,
+      "piso": 30,
+      "ancora": "cooler",
+      "tirar": [],
+      "incluir": [
+        "\\bcooler\\b"
+      ],
+      "exigir": [
+        "\\b120mm\\b"
       ],
       "excluir": [
         "pc gamer",
