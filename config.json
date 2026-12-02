@@ -148,34 +148,6 @@
       ]
     },
     {
-      "nome": "Ryzen 7 5700X",
-      "icone": "🧠",
-      "rotulo": "PROCESSADOR · Ryzen 7 5700X",
-      "teto": 950,
-      "piso": 600,
-      "ancora": "processador|cpu|ryzen|amd",
-      "tirar": [
-        "processador",
-        "cpu"
-      ],
-      "incluir": [
-        "5700\\s*-?\\s*x\\b(?!\\s*-?\\s*3d)",
-        "ryzen\\s*7\\s*5700\\s*x\\b(?!\\s*-?\\s*3d)",
-        "\\br7\\s*5700\\s*x\\b(?!\\s*-?\\s*3d)"
-      ],
-      "exigir": [],
-      "excluir": [
-        "x3d",
-        "5700g",
-        "notebook",
-        "laptop",
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "\\bkit\\b"
-      ]
-    },
-    {
       "nome": "SSD NVMe 1TB",
       "icone": "💾",
       "rotulo": "SSD NVMe · 1TB",
