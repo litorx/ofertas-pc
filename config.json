@@ -441,31 +441,6 @@
       ]
     },
     {
-      "nome": "amd ryzen 7 5700x",
-      "icone": "📦",
-      "rotulo": "AMD RYZEN 7 5700X",
-      "teto": 999,
-      "piso": 250,
-      "ancora": "amd",
-      "tirar": [],
-      "incluir": [
-        "\\bamd\\b"
-      ],
-      "exigir": [
-        "\\bryzen\\b",
-        "\\b7\\b",
-        "\\b5700x\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "8 GB DDR4-3200",
       "icone": "📦",
       "rotulo": "8 GB DDR4-3200",
