@@ -8,17 +8,6 @@
   "_prod": [
     {
       "pc": "Ryzen 7 5700X",
-      "p": 884,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "oem",
-        "cooler"
-      ],
-      "t": "2026-11-25T04:17:54.588Z"
-    },
-    {
-      "pc": "Ryzen 7 5700X",
       "p": 929,
       "tk": [
         "ryzen",
@@ -2473,6 +2462,18 @@
         "r7"
       ],
       "t": "2026-12-02T14:29:09.459Z"
+    },
+    {
+      "pc": "Ram DDR4 8GB",
+      "p": 238,
+      "tk": [
+        "ram",
+        "envinda",
+        "8gb",
+        "2133mhz",
+        "ecc"
+      ],
+      "t": "2026-12-02T15:04:29.580Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2989,5 +2990,6 @@
   "cupom|Shopee|H0R4D0CUP0M5|R$ 5|25": "2026-12-02T14:01:11.746Z",
   "cupom|Shopee|C0MPR4D3Z3MBR0|R$ 10|50": "2026-12-02T14:10:18.503Z",
   "cupom|KaBuM|ARTISTA10|10%||mesadigitalizadora": "2026-12-02T14:17:58.603Z",
-  "cupom|Mercado Livre|AOPLFFKWFJIOQWFN|R$ 30|299": "2026-12-02T15:00:13.340Z"
+  "cupom|Mercado Livre|AOPLFFKWFJIOQWFN|R$ 30|299": "2026-12-02T15:00:13.340Z",
+  "Ram DDR4 8GB|238": "2026-12-02T15:04:29.580Z"
 }
