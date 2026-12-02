@@ -590,33 +590,6 @@
       ]
     },
     {
-      "nome": "Galax GeForce RTX 5060 Ti 8GB",
-      "icone": "📦",
-      "rotulo": "GALAX GEFORCE RTX 5060 TI 8GB",
-      "teto": 2600,
-      "piso": 650,
-      "ancora": "Galax",
-      "tirar": [],
-      "incluir": [
-        "\\bGalax\\b"
-      ],
-      "exigir": [
-        "\\bGeForce\\b",
-        "\\bRTX\\b",
-        "\\b5060\\b",
-        "\\bTi\\b",
-        "\\b8\\s*GB\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "i5-12600K",
       "icone": "📦",
       "rotulo": "I5-12600K",
