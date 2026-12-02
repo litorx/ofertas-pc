@@ -514,30 +514,6 @@
       ]
     },
     {
-      "nome": "RX 7600 8GB",
-      "icone": "📦",
-      "rotulo": "RX 7600 8GB",
-      "teto": 1600,
-      "piso": 425,
-      "ancora": "RX",
-      "tirar": [],
-      "incluir": [
-        "\\bRX\\b"
-      ],
-      "exigir": [
-        "\\b7600\\b",
-        "\\b8\\s*GB\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "RTX 5050 8GB",
       "icone": "📦",
       "rotulo": "RTX 5050 8GB",
