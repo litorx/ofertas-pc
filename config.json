@@ -176,35 +176,6 @@
       ]
     },
     {
-      "nome": "Ryzen 5 5600X",
-      "icone": "🧠",
-      "rotulo": "PROCESSADOR · Ryzen 5 5600X",
-      "teto": 700,
-      "piso": 400,
-      "ancora": "processador|cpu|ryzen|amd",
-      "tirar": [
-        "processador",
-        "cpu"
-      ],
-      "incluir": [
-        "5600\\s*-?\\s*x\\b(?!\\s*-?\\s*3d)",
-        "ryzen\\s*5\\s*5600\\s*x\\b",
-        "\\br5\\s*5600\\s*x\\b"
-      ],
-      "exigir": [],
-      "excluir": [
-        "x3d",
-        "5600g",
-        "5600gt",
-        "notebook",
-        "laptop",
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "\\bkit\\b"
-      ]
-    },
-    {
       "nome": "SSD NVMe 1TB",
       "icone": "💾",
       "rotulo": "SSD NVMe · 1TB",
