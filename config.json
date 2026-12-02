@@ -710,29 +710,6 @@
       ]
     },
     {
-      "nome": "GTA 6",
-      "icone": "📦",
-      "rotulo": "GTA 6",
-      "teto": 300,
-      "piso": 75,
-      "ancora": "GTA",
-      "tirar": [],
-      "incluir": [
-        "\\bGTA\\b"
-      ],
-      "exigir": [
-        "\\b6\\b"
-      ],
-      "excluir": [
-        "pc gamer",
-        "pc completo",
-        "computador",
-        "notebook",
-        "laptop",
-        "kit upgrade"
-      ]
-    },
-    {
       "nome": "GTA vi",
       "icone": "📦",
       "rotulo": "GTA VI",
