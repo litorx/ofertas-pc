@@ -8,20 +8,6 @@
   "_prod": [
     {
       "pc": "Placa-mãe B550 / B550M",
-      "p": 509,
-      "tk": [
-        "msi",
-        "pro",
-        "b550m",
-        "wifi6e",
-        "wi",
-        "fi",
-        "6e"
-      ],
-      "t": "2026-11-25T14:44:37.260Z"
-    },
-    {
-      "pc": "Placa-mãe B550 / B550M",
       "p": 424,
       "tk": [
         "hdmi",
@@ -2479,6 +2465,19 @@
         "cl16"
       ],
       "t": "2026-12-03T04:25:06.571Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 91,
+      "tk": [
+        "cooler",
+        "mach1",
+        "boreal",
+        "digital",
+        "argb",
+        "120mm"
+      ],
+      "t": "2026-12-03T05:46:38.119Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3013,7 +3012,7 @@
   "cupom|KaBuM|NOTEACER10|10%||notebooksseleciona": "2026-12-02T19:51:39.820Z",
   "cupom|Shopee|ULT1M0D0D14|R$ 20|110": "2026-12-02T20:01:27.877Z",
   "cupom|Mercado Livre|ECONOMIATOTAL|20%|": "2026-12-02T21:11:01.430Z",
-  "cooler 120mm|91": "2026-12-02T21:46:32.884Z",
+  "cooler 120mm|91": "2026-12-03T05:46:38.119Z",
   "cupom|Magalu|CUPOMMAGALU99|R$ 99|199": "2026-12-03T00:25:11.086Z",
   "cupom|Amazon|||": "2026-12-03T00:50:24.847Z",
   "cupom|Amazon||40%|": "2026-12-03T00:52:12.312Z",
