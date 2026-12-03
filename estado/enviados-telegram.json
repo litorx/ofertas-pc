@@ -7,16 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Ryzen 7 5700X",
-      "p": 938,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "4ghz"
-      ],
-      "t": "2026-11-25T15:08:05.194Z"
-    },
-    {
       "pc": "Placa-mãe B550 / B550M",
       "p": 364,
       "tk": [
@@ -2482,6 +2472,18 @@
         "mb"
       ],
       "t": "2026-12-03T14:10:03.397Z"
+    },
+    {
+      "pc": "Ram DDR4 8GB",
+      "p": 240,
+      "tk": [
+        "ram",
+        "envinda",
+        "8gb",
+        "2133mhz",
+        "ecc"
+      ],
+      "t": "2026-12-03T16:54:46.395Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -2845,8 +2847,8 @@
   "cupom|Shopee|4FFN0V3MBR0|R$ 10|59": "2026-11-30T13:01:27.926Z",
   "cupom|AliExpress|AFFBF01||": "2026-11-30T13:06:00.246Z",
   "cupom|AliExpress|BLACKAE1||": "2026-11-30T13:06:00.246Z",
-  "cupom|AliExpress|BLACKAE2||": "2026-12-01T14:15:30.580Z",
-  "cupom|AliExpress|AFFBF02||": "2026-11-30T13:06:01.339Z",
+  "cupom|AliExpress|BLACKAE2||": "2026-12-03T16:54:47.481Z",
+  "cupom|AliExpress|AFFBF02||": "2026-12-03T16:54:47.481Z",
   "SSD NVMe 512GB|331": "2026-11-30T13:36:57.516Z",
   "cupom|AliExpress|CUSUNVME01||": "2026-11-30T13:36:58.613Z",
   "cupom|AliExpress|AFFBF03||": "2026-12-01T12:43:58.389Z",
@@ -3041,5 +3043,6 @@
   "cupom|Mercado Livre|EEMELI|15%|": "2026-12-03T15:00:23.480Z",
   "cupom|Shopee|V1NH010OFF|R$ 10|40": "2026-12-03T15:00:33.679Z",
   "cupom|Mercado Livre|1XMELI|15%|129": "2026-12-03T16:00:08.632Z",
-  "cupom|Mercado Livre|TVMELI|R$ 200|1599": "2026-12-03T16:31:13.195Z"
+  "cupom|Mercado Livre|TVMELI|R$ 200|1599": "2026-12-03T16:31:13.195Z",
+  "Ram DDR4 8GB|240": "2026-12-03T16:54:46.395Z"
 }
