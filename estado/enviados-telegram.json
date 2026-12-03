@@ -7,18 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Placa-mãe B550 / B550M",
-      "p": 364,
-      "tk": [
-        "husky",
-        "nexus",
-        "b550",
-        "nvme",
-        "3200mhz"
-      ],
-      "t": "2026-11-25T15:17:57.303Z"
-    },
-    {
       "pc": "SSD NVMe 1TB",
       "p": 726,
       "tk": [
@@ -2484,6 +2472,18 @@
         "ecc"
       ],
       "t": "2026-12-03T16:54:46.395Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 120.94,
+      "tk": [
+        "cooler",
+        "fan",
+        "argb",
+        "ps120",
+        "120mm"
+      ],
+      "t": "2026-12-03T17:05:10.137Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3045,5 +3045,6 @@
   "cupom|Mercado Livre|1XMELI|15%|129": "2026-12-03T16:00:08.632Z",
   "cupom|Mercado Livre|TVMELI|R$ 200|1599": "2026-12-03T16:31:13.195Z",
   "Ram DDR4 8GB|240": "2026-12-03T16:54:46.395Z",
-  "cupom|KaBuM|SSDNATALINA|10%||ssdsselecionados": "2026-12-03T17:02:11.641Z"
+  "cupom|KaBuM|SSDNATALINA|10%||ssdsselecionados": "2026-12-03T17:02:11.641Z",
+  "cooler 120mm|120.94": "2026-12-03T17:05:10.137Z"
 }
