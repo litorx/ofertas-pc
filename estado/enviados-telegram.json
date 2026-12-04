@@ -7,17 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Ryzen 7 5700X",
-      "p": 965,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "oem",
-        "cooler"
-      ],
-      "t": "2026-11-25T20:15:50.910Z"
-    },
-    {
       "pc": "RX 9060 XT 16GB",
       "p": 3191,
       "tk": [
@@ -2482,6 +2471,19 @@
         "grey"
       ],
       "t": "2026-12-04T14:00:53.379Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 99,
+      "tk": [
+        "cooler",
+        "processador",
+        "pichau",
+        "sage",
+        "v3",
+        "argb"
+      ],
+      "t": "2026-12-04T17:53:57.410Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3077,5 +3079,6 @@
   "cupom|Magalu|CUPOMAPPNATALINO|10%|": "2026-12-04T15:02:57.239Z",
   "cupom|Mercado Livre|MELIK3|15%|399": "2026-12-04T16:01:03.714Z",
   "cupom|Mercado Livre|SUPER15NATAL|15%|199": "2026-12-04T16:31:26.954Z",
-  "cupom|KaBuM|SOJOGAO||": "2026-12-04T17:35:35.720Z"
+  "cupom|KaBuM|SOJOGAO||": "2026-12-04T17:35:35.720Z",
+  "cooler 120mm|99": "2026-12-04T17:53:57.410Z"
 }
