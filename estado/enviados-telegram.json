@@ -7,16 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Ryzen 7 5700X",
-      "p": 938,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "4ghz"
-      ],
-      "t": "2026-11-25T23:08:19.465Z"
-    },
-    {
       "pc": "Water cooler 360 branco",
       "p": 256,
       "tk": [
@@ -2482,6 +2472,20 @@
         "120mm"
       ],
       "t": "2026-12-05T13:34:04.758Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 120,
+      "tk": [
+        "cooler",
+        "fan",
+        "argb",
+        "ps120",
+        "120mm",
+        "pinos",
+        "5v"
+      ],
+      "t": "2026-12-05T16:07:19.634Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3097,5 +3101,6 @@
   "cupom|Mercado Livre|LARCONECTADO|8%|199": "2026-12-05T12:02:31.524Z",
   "cupom|Mercado Livre|VOLTAAQUI25|25%|": "2026-12-05T12:02:31.524Z",
   "cupom|Mercado Livre|MELIH3|R$ 40|129": "2026-12-05T15:00:40.556Z",
-  "cupom|Mercado Livre|MELIDK|15%|129": "2026-12-05T16:00:29.108Z"
+  "cupom|Mercado Livre|MELIDK|15%|129": "2026-12-05T16:00:29.108Z",
+  "cooler 120mm|120": "2026-12-05T16:07:19.634Z"
 }
