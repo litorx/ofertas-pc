@@ -8,19 +8,6 @@
   "_prod": [
     {
       "pc": "Water cooler 360 branco",
-      "p": 277,
-      "tk": [
-        "msi",
-        "mag",
-        "coreliquid",
-        "a12",
-        "argb",
-        "360mm"
-      ],
-      "t": "2026-11-26T01:26:54.711Z"
-    },
-    {
-      "pc": "Water cooler 360 branco",
       "p": 289,
       "tk": [
         "gigabyte",
@@ -2486,6 +2473,21 @@
         "argb"
       ],
       "t": "2026-12-06T11:41:00.530Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 119,
+      "tk": [
+        "cooler",
+        "pcyes",
+        "frost",
+        "pulse",
+        "ghost",
+        "tdp",
+        "180w",
+        "fan"
+      ],
+      "t": "2026-12-06T13:20:23.901Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3122,5 +3124,6 @@
   "cupom|Mercado Livre|OFERTAJA15|15%|1": "2026-12-06T12:04:56.955Z",
   "cupom|Mercado Livre|VALEAGORA15|15%|1": "2026-12-06T12:04:56.955Z",
   "cupom|Mercado Livre|PROMOTECH|8%|199": "2026-12-06T12:04:56.955Z",
-  "cupom|Mercado Livre|OFFSEMPREML|8%|199": "2026-12-06T12:04:56.955Z"
+  "cupom|Mercado Livre|OFFSEMPREML|8%|199": "2026-12-06T12:04:56.955Z",
+  "cooler 120mm|119": "2026-12-06T13:20:23.901Z"
 }
