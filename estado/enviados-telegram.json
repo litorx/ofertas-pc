@@ -3135,5 +3135,12 @@
   "cupom|Mercado Livre|MELIB5|R$ 20|119": "2026-12-06T22:00:24.088Z",
   "cupom|Mercado Livre|4UMELI|R$ 40|399": "2026-12-06T22:00:24.088Z",
   "cupom|Mercado Livre|MELIE9|R$ 100|999": "2026-12-06T22:00:53.496Z",
-  "cupom|Mercado Livre|4UMELI|R$ 50|399": "2026-12-06T22:38:55.070Z"
+  "cupom|Mercado Livre|4UMELI|R$ 50|399": "2026-12-06T22:38:55.070Z",
+  "cupom|AliExpress||R$ 12|95": "2026-12-06T23:58:09.405Z",
+  "cupom|AliExpress||R$ 25|200": "2026-12-06T23:58:09.405Z",
+  "cupom|AliExpress||R$ 45|350": "2026-12-06T23:58:09.405Z",
+  "cupom|AliExpress||R$ 95|750": "2026-12-06T23:58:09.405Z",
+  "cupom|AliExpress||R$ 180|1420": "2026-12-06T23:58:09.405Z",
+  "cupom|AliExpress||R$ 260|2100": "2026-12-06T23:58:09.405Z",
+  "cupom|AliExpress||R$ 340|2780": "2026-12-06T23:58:09.405Z"
 }
