@@ -8,17 +8,6 @@
   "_prod": [
     {
       "pc": "Ryzen 7 5700X",
-      "p": 912,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "4ghz",
-        "box"
-      ],
-      "t": "2026-11-26T15:07:01.956Z"
-    },
-    {
-      "pc": "Ryzen 7 5700X",
       "p": 977,
       "tk": [
         "ryzen",
@@ -2485,6 +2474,18 @@
         "ecc"
       ],
       "t": "2026-12-07T11:12:32.772Z"
+    },
+    {
+      "pc": "SSD NVMe 512GB",
+      "p": 337,
+      "tk": [
+        "cusu",
+        "cv3500q",
+        "3500mbs",
+        "gen3",
+        "512gb"
+      ],
+      "t": "2026-12-07T16:39:48.647Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3202,5 +3203,8 @@
   "cupom|AliExpress|IFPNVSEZ||": "2026-12-07T16:11:20.943Z",
   "cupom|AliExpress|TDP5||": "2026-12-07T16:22:45.993Z",
   "cupom|AliExpress|ALONG98WQ||": "2026-12-07T16:22:45.993Z",
-  "cupom|AliExpress|IFPPG74M||": "2026-12-07T16:29:17.164Z"
+  "cupom|AliExpress|IFPPG74M||": "2026-12-07T16:29:17.164Z",
+  "SSD NVMe 512GB|337": "2026-12-07T16:39:48.647Z",
+  "cupom|AliExpress|512GB||": "2026-12-07T16:39:49.682Z",
+  "cupom|AliExpress|IFPR3PWN||": "2026-12-07T16:39:49.682Z"
 }
