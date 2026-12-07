@@ -8,21 +8,6 @@
   "_prod": [
     {
       "pc": "Fonte 650W",
-      "p": 188,
-      "tk": [
-        "fonte",
-        "msi",
-        "mag",
-        "bn65a",
-        "650w",
-        "80",
-        "plus",
-        "bronze"
-      ],
-      "t": "2026-11-26T03:11:38.400Z"
-    },
-    {
-      "pc": "Fonte 650W",
       "p": 187,
       "tk": [
         "fonte",
@@ -2489,6 +2474,19 @@
         "grey"
       ],
       "t": "2026-12-06T19:41:02.760Z"
+    },
+    {
+      "pc": "SSD NVMe 1TB",
+      "p": 728,
+      "tk": [
+        "kingston",
+        "nv3",
+        "1tb",
+        "2280",
+        "pcie",
+        "nvme"
+      ],
+      "t": "2026-12-07T03:04:39.710Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3151,5 +3149,6 @@
   "cupom|AliExpress|TDP6|R$ 260|2100": "2026-12-07T00:04:18.285Z",
   "cupom|AliExpress|TDP7|R$ 340|2780": "2026-12-07T00:04:18.285Z",
   "cupom|Mercado Livre||20%||entregasfull": "2026-12-07T00:08:13.461Z",
-  "cupom|Mercado Livre|MELIEA|20%|119": "2026-12-07T03:00:23.671Z"
+  "cupom|Mercado Livre|MELIEA|20%|119": "2026-12-07T03:00:23.671Z",
+  "SSD NVMe 1TB|728": "2026-12-07T03:04:39.710Z"
 }
