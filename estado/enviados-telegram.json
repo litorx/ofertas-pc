@@ -2938,7 +2938,7 @@
   "cupom|Mercado Livre|CUIDADOESSENCIAL|10%|129": "2026-12-01T12:00:47.016Z",
   "cupom|Mercado Livre|HOMETECH|10%|199": "2026-12-01T12:00:47.016Z",
   "cupom|Mercado Livre|MUNDOINFANTIL|12%|129": "2026-12-01T12:00:47.016Z",
-  "cupom|Mercado Livre||8%|129": "2026-12-01T12:00:47.016Z",
+  "cupom|Mercado Livre||8%|129": "2026-12-07T12:00:30.234Z",
   "cupom|Mercado Livre|APROVEITAMELI|30%|": "2026-12-01T12:01:39.036Z",
   "cupom|Mercado Livre|LARCOMESTILO|8%|129": "2026-12-01T12:01:39.036Z",
   "cupom|Mercado Livre|RODALIVRE|8%|129": "2026-12-01T12:01:39.036Z",
@@ -3160,5 +3160,12 @@
   "cupom|Mercado Livre|OFERTANACOMPRA|30%|": "2026-12-07T11:44:49.956Z",
   "cupom|Amazon||60%||pecasautomotivasso": "2026-12-07T11:48:30.589Z",
   "cupom|Mercado Livre|UDMELI|R$ 40|399": "2026-12-07T12:00:26.412Z",
-  "cupom|Mercado Livre|0UMELI|10%|999": "2026-12-07T12:00:26.412Z"
+  "cupom|Mercado Livre|0UMELI|10%|999": "2026-12-07T12:00:26.412Z",
+  "cupom|Mercado Livre|PROMOMELI|8%|199": "2026-12-07T12:00:30.234Z",
+  "cupom|Mercado Livre|LOOKDODIA|10%|79": "2026-12-07T12:00:30.234Z",
+  "cupom|Mercado Livre|PELEILUMINADA|10%|129": "2026-12-07T12:00:30.234Z",
+  "cupom|Mercado Livre|VIDASAUDAVEL|10%|129": "2026-12-07T12:00:30.234Z",
+  "cupom|Mercado Livre|OFERTATECHCASA|10%|199": "2026-12-07T12:00:30.234Z",
+  "cupom|Mercado Livre|BASEFORTE|12%|129": "2026-12-07T12:00:30.234Z",
+  "cupom|Mercado Livre|HORADABRINCADEIRA|12%|129": "2026-12-07T12:00:30.234Z"
 }
