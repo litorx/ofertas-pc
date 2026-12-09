@@ -8,17 +8,6 @@
   "_prod": [
     {
       "pc": "Ryzen 7 5700X",
-      "p": 845,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "oem",
-        "cooler"
-      ],
-      "t": "2026-11-27T03:07:56.087Z"
-    },
-    {
-      "pc": "Ryzen 7 5700X",
       "p": 929,
       "tk": [
         "ryzen",
@@ -2484,6 +2473,17 @@
         "iii"
       ],
       "t": "2026-12-09T17:34:49.669Z"
+    },
+    {
+      "pc": "SSD NVMe 2TB",
+      "p": 1783,
+      "tk": [
+        "2tb",
+        "kootion",
+        "7200mb",
+        "pci"
+      ],
+      "t": "2026-12-09T17:57:12.326Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3282,5 +3282,6 @@
   "cupom|Mercado Livre|FAVORITO15|15%|19": "2026-12-09T16:54:21.412Z",
   "cupom|KaBuM|PISCOUVOLTOU||": "2026-12-09T17:04:05.216Z",
   "cupom|Mercado Livre|VESTIDOSMELI|15%|59": "2026-12-09T17:36:50.692Z",
-  "cupom|Amazon||20%||colecionaveis": "2026-12-09T17:43:25.520Z"
+  "cupom|Amazon||20%||colecionaveis": "2026-12-09T17:43:25.520Z",
+  "SSD NVMe 2TB|1783": "2026-12-09T17:57:12.326Z"
 }
