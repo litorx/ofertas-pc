@@ -8,20 +8,6 @@
   "_prod": [
     {
       "pc": "Water cooler 360 branco",
-      "p": 251,
-      "tk": [
-        "cooler",
-        "master",
-        "elite",
-        "liquid",
-        "360mm",
-        "rgb",
-        "cpu"
-      ],
-      "t": "2026-11-26T23:30:10.989Z"
-    },
-    {
-      "pc": "Water cooler 360 branco",
       "p": 252,
       "tk": [
         "msi",
@@ -2481,6 +2467,19 @@
         "3650mbs"
       ],
       "t": "2026-12-08T23:35:07.171Z"
+    },
+    {
+      "pc": "RAM DDR4 16GB",
+      "p": 216,
+      "tk": [
+        "16gb",
+        "turbina",
+        "3200mhz",
+        "288",
+        "pinos",
+        "cl16"
+      ],
+      "t": "2026-12-09T01:03:43.106Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3233,7 +3232,7 @@
   "cupom|Shopee|3U4M0MU1T0|R$ 20|60": "2026-12-08T15:00:31.528Z",
   "cupom|Mercado Livre|BUMELI|10%|999": "2026-12-08T16:00:26.425Z",
   "cupom|Shopee|DEZESPORTE15OFF|R$ 15|89": "2026-12-08T16:45:29.883Z",
-  "RAM DDR4 16GB|216": "2026-12-08T17:03:39.071Z",
+  "RAM DDR4 16GB|216": "2026-12-09T01:03:43.106Z",
   "cooler 120mm|69.99": "2026-12-08T17:51:43.215Z",
   "cupom|Mercado Livre|MELIUM|15%|159": "2026-12-08T18:00:15.204Z",
   "cupom|Mercado Livre|ETMELI|15%|": "2026-12-08T18:00:57.334Z",
