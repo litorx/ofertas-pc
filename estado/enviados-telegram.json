@@ -7,19 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Water cooler 360 branco",
-      "p": 252,
-      "tk": [
-        "msi",
-        "mag",
-        "coreliquid",
-        "a12",
-        "argb",
-        "360mm"
-      ],
-      "t": "2026-11-26T23:31:36.067Z"
-    },
-    {
       "pc": "RX 7600 8GB",
       "p": 1599,
       "tk": [
@@ -2480,6 +2467,20 @@
         "cl16"
       ],
       "t": "2026-12-09T01:03:43.106Z"
+    },
+    {
+      "pc": "SSD NVMe 1TB",
+      "p": 612,
+      "tk": [
+        "pcie",
+        "gen3x4",
+        "2280",
+        "unidade",
+        "estado",
+        "solido",
+        "interna"
+      ],
+      "t": "2026-12-09T03:20:10.412Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3259,5 +3260,6 @@
   "cupom|Amazon|APROVEITA50||": "2026-12-08T22:19:13.292Z",
   "SSD NVMe 512GB|356": "2026-12-08T23:35:07.171Z",
   "cupom|Mercado Livre|SAMSUNG10OFF|10%|900": "2026-12-08T23:55:52.923Z",
-  "cupom|Mercado Livre|MELI81|R$ 40|199": "2026-12-09T03:00:11.700Z"
+  "cupom|Mercado Livre|MELI81|R$ 40|199": "2026-12-09T03:00:11.700Z",
+  "SSD NVMe 1TB|612": "2026-12-09T03:20:10.412Z"
 }
