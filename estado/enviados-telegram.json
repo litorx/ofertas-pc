@@ -8,20 +8,6 @@
   "_prod": [
     {
       "pc": "Ram DDR4 8GB",
-      "p": 274,
-      "tk": [
-        "ram",
-        "rise",
-        "mode",
-        "diamond",
-        "8gb",
-        "2666mhz",
-        "branca"
-      ],
-      "t": "2026-11-27T08:22:16.118Z"
-    },
-    {
-      "pc": "Ram DDR4 8GB",
       "p": 289,
       "tk": [
         "ram",
@@ -2488,6 +2474,18 @@
         "valor"
       ],
       "t": "2026-12-10T14:25:02.036Z"
+    },
+    {
+      "pc": "Ram DDR4 8GB",
+      "p": 250,
+      "tk": [
+        "ram",
+        "envinda",
+        "8gb",
+        "2133mhz",
+        "ecc"
+      ],
+      "t": "2026-12-10T15:24:01.389Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3299,7 +3297,7 @@
   "cupom|Mercado Livre|AVENE15|15%|": "2026-12-09T21:12:48.613Z",
   "cupom|Amazon||40%||belezaemercadosono": "2026-12-09T23:29:19.040Z",
   "cupom|Magalu|INFLUDEZ100|R$ 100|1000": "2026-12-10T00:52:57.895Z",
-  "Ram DDR4 8GB|250": "2026-12-10T00:59:14.343Z",
+  "Ram DDR4 8GB|250": "2026-12-10T15:24:01.389Z",
   "cupom|AliExpress|TDP1||": "2026-12-10T01:41:55.800Z",
   "cupom|AliExpress|IFP5YI3V||": "2026-12-10T01:41:55.800Z",
   "cupom|Mercado Livre|ZFMELI|20%|119": "2026-12-10T03:00:58.389Z",
