@@ -7,22 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "RX 7600 8GB",
-      "p": 1591,
-      "tk": [
-        "rx",
-        "7600",
-        "challenger",
-        "pro",
-        "oc",
-        "radeon",
-        "8gb",
-        "gddr6",
-        "triple"
-      ],
-      "t": "2026-11-27T11:27:14.289Z"
-    },
-    {
       "pc": "Water cooler 360 branco",
       "p": 262,
       "tk": [
@@ -2477,6 +2461,18 @@
         "leitura"
       ],
       "t": "2026-12-10T16:53:28.881Z"
+    },
+    {
+      "pc": "SSD NVMe 2TB",
+      "p": 1783,
+      "tk": [
+        "2tb",
+        "kootion",
+        "7200",
+        "mb",
+        "pci"
+      ],
+      "t": "2026-12-10T17:11:06.403Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3276,7 +3272,7 @@
   "cupom|KaBuM|PISCOUVOLTOU||": "2026-12-09T17:04:05.216Z",
   "cupom|Mercado Livre|VESTIDOSMELI|15%|59": "2026-12-09T17:36:50.692Z",
   "cupom|Amazon||20%||colecionaveis": "2026-12-09T17:43:25.520Z",
-  "SSD NVMe 2TB|1783": "2026-12-09T17:57:12.326Z",
+  "SSD NVMe 2TB|1783": "2026-12-10T17:11:06.403Z",
   "cupom|AliExpress|IFPWYXQR||": "2026-12-09T17:58:14.674Z",
   "cupom|Mercado Livre|MELIYR|15%|89": "2026-12-09T18:00:22.374Z",
   "cupom|Mercado Livre|MELI1P|15%|129": "2026-12-09T18:00:22.374Z",
