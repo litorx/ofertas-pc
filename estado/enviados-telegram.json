@@ -7,18 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Ram DDR4 8GB",
-      "p": 306,
-      "tk": [
-        "ram",
-        "juhor",
-        "8gb",
-        "3200mhz",
-        "valor"
-      ],
-      "t": "2026-11-27T14:33:49.188Z"
-    },
-    {
       "pc": "Water cooler 360 branco",
       "p": 269.99,
       "tk": [
@@ -2482,6 +2470,19 @@
         "410"
       ],
       "t": "2026-12-11T18:26:27.744Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 94.99,
+      "tk": [
+        "cooler",
+        "gabinete",
+        "asus",
+        "tuf",
+        "tr120",
+        "argb"
+      ],
+      "t": "2026-12-11T19:41:57.784Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3370,5 +3371,6 @@
   "cupom|KaBuM|TIMESNEWROMAN|15%|": "2026-12-11T18:38:33.036Z",
   "cupom|KaBuM|CINQUENTAO|50%|": "2026-12-11T18:51:11.642Z",
   "cupom|Mercado Livre|ESPORTE1212|5%|299": "2026-12-11T18:51:34.199Z",
-  "cupom|Mercado Livre|FXMELIMAIS|20%|249": "2026-12-11T19:01:00.463Z"
+  "cupom|Mercado Livre|FXMELIMAIS|20%|249": "2026-12-11T19:01:00.463Z",
+  "cooler 120mm|94.99": "2026-12-11T19:41:57.784Z"
 }
