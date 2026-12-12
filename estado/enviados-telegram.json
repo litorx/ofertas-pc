@@ -7,19 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Ryzen 7 5700X",
-      "p": 887,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "100",
-        "100000926wof",
-        "nucleos",
-        "6ghz"
-      ],
-      "t": "2026-11-27T20:07:21.274Z"
-    },
-    {
       "pc": "SSD NVMe 512GB",
       "p": 296,
       "tk": [
@@ -2495,6 +2482,19 @@
         "120mm"
       ],
       "t": "2026-12-12T20:01:42.270Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 125,
+      "tk": [
+        "cooler",
+        "husky",
+        "alisius",
+        "500",
+        "argb",
+        "display"
+      ],
+      "t": "2026-12-12T21:33:24.291Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3490,5 +3490,6 @@
   "cupom|Mercado Livre|57MELI|R$ 250|1599": "2026-12-12T20:00:54.808Z",
   "cupom|Mercado Livre|BTMELI|20%|": "2026-12-12T21:00:33.162Z",
   "cupom|Shopee|VONIXX20|R$ 20|150": "2026-12-12T21:01:08.843Z",
-  "cupom|Mercado Livre|DATADUPLAMELI|10%|79": "2026-12-12T21:29:14.405Z"
+  "cupom|Mercado Livre|DATADUPLAMELI|10%|79": "2026-12-12T21:29:14.405Z",
+  "cooler 120mm|125": "2026-12-12T21:33:24.291Z"
 }
