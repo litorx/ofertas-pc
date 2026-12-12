@@ -7,15 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "SSD SATA 512GB",
-      "p": 286,
-      "tk": [
-        "netac",
-        "512gb"
-      ],
-      "t": "2026-11-27T15:44:06.732Z"
-    },
-    {
       "pc": "RAM DDR4 16GB",
       "p": 259,
       "tk": [
@@ -2488,6 +2479,19 @@
         "rpm"
       ],
       "t": "2026-12-12T03:39:30.099Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 94.99,
+      "tk": [
+        "cooler",
+        "gabinete",
+        "asus",
+        "tuf",
+        "tr120",
+        "argb"
+      ],
+      "t": "2026-12-12T11:40:12.908Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3377,7 +3381,7 @@
   "cupom|KaBuM|CINQUENTAO|50%|": "2026-12-11T18:51:11.642Z",
   "cupom|Mercado Livre|ESPORTE1212|5%|299": "2026-12-11T18:51:34.199Z",
   "cupom|Mercado Livre|FXMELIMAIS|20%|249": "2026-12-11T19:01:00.463Z",
-  "cooler 120mm|94.99": "2026-12-11T19:41:57.784Z",
+  "cooler 120mm|94.99": "2026-12-12T11:40:12.908Z",
   "cupom|Mercado Livre|NINJA5|5%|399": "2026-12-11T20:22:27.523Z",
   "cupom|Mercado Livre|PRECOREDUZIDO|30%|": "2026-12-11T20:33:26.919Z",
   "cupom|Shopee|H0HOSH0527||": "2026-12-11T22:01:47.659Z",
