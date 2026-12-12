@@ -8,20 +8,6 @@
   "_prod": [
     {
       "pc": "SSD NVMe 2TB",
-      "p": 1065,
-      "tk": [
-        "sata",
-        "disco",
-        "solido",
-        "interno",
-        "lexar",
-        "lnq100x1920",
-        "rnnnu"
-      ],
-      "t": "2026-11-27T17:12:49.281Z"
-    },
-    {
-      "pc": "SSD NVMe 2TB",
       "p": 1494.54,
       "tk": [
         "2tb",
@@ -2501,6 +2487,19 @@
         "edition"
       ],
       "t": "2026-12-12T15:41:34.487Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 93,
+      "tk": [
+        "cooler",
+        "mach1",
+        "logic",
+        "gk120",
+        "rgb",
+        "120mm"
+      ],
+      "t": "2026-12-12T15:53:29.191Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3459,5 +3458,6 @@
   "cupom|Shopee|D0Z3D0Z3|R$ 20|60": "2026-12-12T15:00:38.510Z",
   "cupom|Shopee|M4RCIASENSITIVA||": "2026-12-12T15:20:48.711Z",
   "cooler 120mm|123": "2026-12-12T15:23:03.950Z",
-  "cupom|Shopee|SH0PROM0CS|R$ 10|40": "2026-12-12T15:48:01.023Z"
+  "cupom|Shopee|SH0PROM0CS|R$ 10|40": "2026-12-12T15:48:01.023Z",
+  "cooler 120mm|93": "2026-12-12T15:53:29.191Z"
 }
