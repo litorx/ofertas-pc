@@ -3316,7 +3316,7 @@
   "cupom|AliExpress|IFP5YI3V||": "2026-12-10T01:41:55.800Z",
   "cupom|Mercado Livre|ZFMELI|20%|119": "2026-12-10T03:00:58.389Z",
   "cupom|Shopee|12SH0P3312|R$ 20|60": "2026-12-11T11:09:04.851Z",
-  "cupom|Mercado Livre|VALEAGORA35|35%|": "2026-12-10T11:53:23.019Z",
+  "cupom|Mercado Livre|VALEAGORA35|35%|": "2026-12-12T19:07:17.222Z",
   "cupom|Mercado Livre|MELI2Z|R$ 20|119": "2026-12-10T12:00:29.477Z",
   "cupom|Mercado Livre|MELI4A|R$ 50|399": "2026-12-10T12:00:29.477Z",
   "cupom|Mercado Livre|MELIXD|R$ 110|999": "2026-12-10T12:00:29.477Z",
@@ -3339,7 +3339,7 @@
   "SSD SATA 1TB|555": "2026-12-10T16:51:45.636Z",
   "cupom|Mercado Livre|SEUFAVORITO30|30%|": "2026-12-10T17:01:57.289Z",
   "cupom|Mercado Livre|OFERTAVIPML|25%|": "2026-12-10T17:01:57.289Z",
-  "cupom|Mercado Livre|MELIGARANTE35|35%|": "2026-12-10T17:52:22.708Z",
+  "cupom|Mercado Livre|MELIGARANTE35|35%|": "2026-12-12T19:07:17.222Z",
   "cupom|Mercado Livre|TDMELI|15%|99": "2026-12-10T18:01:04.851Z",
   "cupom|Mercado Livre|LYMELI|15%|999": "2026-12-10T18:01:04.851Z",
   "cupom|Mercado Livre|12PETSHOP12|12%|99": "2026-12-10T18:02:19.797Z",
@@ -3483,5 +3483,8 @@
   "cupom|Shopee|VALEAP3NA|R$ 50|120": "2026-12-12T19:00:34.185Z",
   "cupom|Shopee||30%|20": "2026-12-12T19:00:43.111Z",
   "cupom|Mercado Livre|MAISOFERTAS35|35%|": "2026-12-12T19:01:33.286Z",
-  "cupom|Shopee|TANAHOR4AF|R$ 20|75": "2026-12-12T19:02:34.256Z"
+  "cupom|Shopee|TANAHOR4AF|R$ 20|75": "2026-12-12T19:02:34.256Z",
+  "cupom|Mercado Livre|MELIVALEMAIS|35%|": "2026-12-12T19:07:17.222Z",
+  "cupom|Mercado Livre|LEVEAGORA35|35%|": "2026-12-12T19:07:17.222Z",
+  "cupom|Mercado Livre|POUPAAGORA35|35%|": "2026-12-12T19:07:17.222Z"
 }
