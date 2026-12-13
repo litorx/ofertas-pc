@@ -8,17 +8,6 @@
   "_prod": [
     {
       "pc": "Ryzen 7 5700X",
-      "p": 899,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "processador",
-        "r7"
-      ],
-      "t": "2026-11-27T23:56:07.756Z"
-    },
-    {
-      "pc": "Ryzen 7 5700X",
       "p": 854,
       "tk": [
         "ryzen",
@@ -2501,6 +2490,20 @@
         "32gb"
       ],
       "t": "2026-12-13T14:33:15.943Z"
+    },
+    {
+      "pc": "RAM DDR4 16GB",
+      "p": 293,
+      "tk": [
+        "16gb",
+        "8gb",
+        "3200mhz",
+        "2666mhz",
+        "desktop",
+        "pc",
+        "288pin"
+      ],
+      "t": "2026-12-13T16:27:11.303Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3522,5 +3525,6 @@
   "cupom|Mercado Livre|PARABABYS|12%|129": "2026-12-13T12:28:04.108Z",
   "cupom|Mercado Livre|PEGAESSEDESCONTO|25%|": "2026-12-13T14:51:30.415Z",
   "cupom|Mercado Livre|POUPAAGORA|25%|29": "2026-12-13T14:51:30.415Z",
-  "cupom|Mercado Livre|JRMELI|15%|159": "2026-12-13T15:01:05.534Z"
+  "cupom|Mercado Livre|JRMELI|15%|159": "2026-12-13T15:01:05.534Z",
+  "RAM DDR4 16GB|293": "2026-12-13T16:27:11.303Z"
 }
