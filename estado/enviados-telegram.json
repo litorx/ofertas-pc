@@ -8,17 +8,6 @@
   "_prod": [
     {
       "pc": "Ryzen 7 5700X",
-      "p": 799,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "4ghz",
-        "box"
-      ],
-      "t": "2026-11-27T23:08:54.172Z"
-    },
-    {
-      "pc": "Ryzen 7 5700X",
       "p": 899,
       "tk": [
         "ryzen",
@@ -2499,6 +2488,19 @@
         "desktop"
       ],
       "t": "2026-12-13T14:09:46.069Z"
+    },
+    {
+      "pc": "Ram DDR4 8GB",
+      "p": 250,
+      "tk": [
+        "ram",
+        "servidor",
+        "envinda",
+        "8gb",
+        "16gb",
+        "32gb"
+      ],
+      "t": "2026-12-13T14:33:15.943Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3310,7 +3312,7 @@
   "cupom|Mercado Livre|AVENE15|15%|": "2026-12-09T21:12:48.613Z",
   "cupom|Amazon||40%||belezaemercadosono": "2026-12-09T23:29:19.040Z",
   "cupom|Magalu|INFLUDEZ100|R$ 100|1000": "2026-12-10T00:52:57.895Z",
-  "Ram DDR4 8GB|250": "2026-12-10T15:24:01.389Z",
+  "Ram DDR4 8GB|250": "2026-12-13T14:33:15.943Z",
   "cupom|AliExpress|TDP1||": "2026-12-10T01:41:55.800Z",
   "cupom|AliExpress|IFP5YI3V||": "2026-12-10T01:41:55.800Z",
   "cupom|Mercado Livre|ZFMELI|20%|119": "2026-12-10T03:00:58.389Z",
