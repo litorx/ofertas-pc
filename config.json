@@ -12,7 +12,13 @@
     "terabyteshopoficial",
     "RickPromos",
     "ofertasgamer_oficial",
-    "pichauofertas"
+    "pichauofertas",
+    "ctofertaseletroetv",
+    "ofertaseletrodomesticos",
+    "nerdofertas",
+    "pechinchou",
+    "promotop",
+    "oradarofertas"
   ],
   "buscas": [
     "9060 XT",
@@ -680,6 +686,143 @@
         "notebook",
         "laptop",
         "kit upgrade"
+      ]
+    },
+    {
+      "nome": "TV 40 TCL S5K QLED",
+      "icone": "📺",
+      "rotulo": "TV 40\" · TCL 40S5K QLED GOOGLE TV",
+      "teto": 1270,
+      "piso": 600,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\btcl\\b"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv|tvzinha",
+        "\\b40\\s*([\"”“″]|''|pol\\b|polegadas)|\\btv\\b[^\\n]{0,40}\\b40\\b(?!\\s*%| *off)|40s5|40a4|ptv40|p40cr|40s5045",
+        "s5k|qled"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|43|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 40 TCL S5400A",
+      "icone": "📺",
+      "rotulo": "TV 40\" · TCL 40S5400A ANDROID TV",
+      "teto": 1000,
+      "piso": 600,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\btcl\\b"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv|tvzinha",
+        "\\b40\\s*([\"”“″]|''|pol\\b|polegadas)|\\btv\\b[^\\n]{0,40}\\b40\\b(?!\\s*%| *off)|40s5|40a4|ptv40|p40cr|40s5045",
+        "5400"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|43|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 40 Hisense A4NV",
+      "icone": "📺",
+      "rotulo": "TV 40\" · HISENSE 40A4NV",
+      "teto": 1100,
+      "piso": 600,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "hisense|40a4"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv|tvzinha",
+        "\\b40\\s*([\"”“″]|''|pol\\b|polegadas)|\\btv\\b[^\\n]{0,40}\\b40\\b(?!\\s*%| *off)|40s5|40a4|ptv40|p40cr|40s5045"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|43|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 40 Philco Roku",
+      "icone": "📺",
+      "rotulo": "TV 40\" · PHILCO ROKU",
+      "teto": 1000,
+      "piso": 600,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "philco|ptv40|p40cr"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv|tvzinha",
+        "\\b40\\s*([\"”“″]|''|pol\\b|polegadas)|\\btv\\b[^\\n]{0,40}\\b40\\b(?!\\s*%| *off)|40s5|40a4|ptv40|p40cr|40s5045"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|43|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 40 AOC Roku",
+      "icone": "📺",
+      "rotulo": "TV 40\" · AOC 40S5045 ROKU",
+      "teto": 1000,
+      "piso": 600,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\baoc\\b|40s5045"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv|tvzinha",
+        "\\b40\\s*([\"”“″]|''|pol\\b|polegadas)|\\btv\\b[^\\n]{0,40}\\b40\\b(?!\\s*%| *off)|40s5|40a4|ptv40|p40cr|40s5045"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|43|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
       ]
     }
   ]
