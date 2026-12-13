@@ -824,6 +824,173 @@
         "notebook",
         "monitor"
       ]
+    },
+    {
+      "nome": "TV 43 TCL S5K QLED",
+      "icone": "📺",
+      "rotulo": "TV 43\" · TCL 43S5K QLED GOOGLE TV",
+      "teto": 1300,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\btcl\\b|43s5k"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?!\\s*%| *off)|43(s5k|s62|q5f|q6|un85|au801|ua75)|p43krb",
+        "s5k|qled"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 Semp S62 4K",
+      "icone": "📺",
+      "rotulo": "TV 43\" · SEMP 43S62 4K GOOGLE TV",
+      "teto": 1300,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\bsemp\\b|43s62"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?!\\s*%| *off)|43(s5k|s62|q5f|q6|un85|au801|ua75)|p43krb",
+        "s62|4k"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 Samsung Q5F QLED",
+      "icone": "📺",
+      "rotulo": "TV 43\" · SAMSUNG Q5F QLED",
+      "teto": 1300,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "q5f"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?!\\s*%| *off)|43(s5k|s62|q5f|q6|un85|au801|ua75)|p43krb"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 Philco QLED",
+      "icone": "📺",
+      "rotulo": "TV 43\" · PHILCO P43KRB QLED ROKU",
+      "teto": 1150,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "philco|p43krb"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?!\\s*%| *off)|43(s5k|s62|q5f|q6|un85|au801|ua75)|p43krb",
+        "qled|p43krb"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 Hisense Q6 4K",
+      "icone": "📺",
+      "rotulo": "TV 43\" · HISENSE 43Q6 4K QLED",
+      "teto": 1370,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "hisense|43q6"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?!\\s*%| *off)|43(s5k|s62|q5f|q6|un85|au801|ua75)|p43krb",
+        "q6|qled"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 LG 4K",
+      "icone": "📺",
+      "rotulo": "TV 43\" · LG 4K (UN85 / AU801 / UA75)",
+      "teto": 1400,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\blg\\b|43un85|43au801|43ua75"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?!\\s*%| *off)|43(s5k|s62|q5f|q6|un85|au801|ua75)|p43krb",
+        "4k|uhd|nano"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
     }
   ]
 }
