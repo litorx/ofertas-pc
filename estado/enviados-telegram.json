@@ -8,17 +8,6 @@
   "_prod": [
     {
       "pc": "Ryzen 7 5700X",
-      "p": 854,
-      "tk": [
-        "ryzen",
-        "5700x",
-        "4ghz",
-        "box"
-      ],
-      "t": "2026-11-28T00:06:24.464Z"
-    },
-    {
-      "pc": "Ryzen 7 5700X",
       "p": 855,
       "tk": [
         "ryzen",
@@ -2504,6 +2493,19 @@
         "288pin"
       ],
       "t": "2026-12-13T16:27:11.303Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 94.99,
+      "tk": [
+        "cooler",
+        "gabinete",
+        "asus",
+        "tuf",
+        "tr120",
+        "argb"
+      ],
+      "t": "2026-12-14T13:20:39.196Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3393,7 +3395,7 @@
   "cupom|KaBuM|CINQUENTAO|50%|": "2026-12-11T18:51:11.642Z",
   "cupom|Mercado Livre|ESPORTE1212|5%|299": "2026-12-11T18:51:34.199Z",
   "cupom|Mercado Livre|FXMELIMAIS|20%|249": "2026-12-11T19:01:00.463Z",
-  "cooler 120mm|94.99": "2026-12-13T10:01:13.529Z",
+  "cooler 120mm|94.99": "2026-12-14T13:20:39.196Z",
   "cupom|Mercado Livre|NINJA5|5%|399": "2026-12-11T20:22:27.523Z",
   "cupom|Mercado Livre|PRECOREDUZIDO|30%|": "2026-12-11T20:33:26.919Z",
   "cupom|Shopee|H0HOSH0527||": "2026-12-11T22:01:47.659Z",
