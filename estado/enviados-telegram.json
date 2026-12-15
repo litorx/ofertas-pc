@@ -7,30 +7,6 @@
   "Placa-mãe B550 / B550M|599.99": "2026-11-24T17:25:38.911Z",
   "_prod": [
     {
-      "pc": "Ram DDR4 8GB",
-      "p": 232,
-      "tk": [
-        "ram",
-        "envinda",
-        "8gb",
-        "2133mhz",
-        "ecc"
-      ],
-      "t": "2026-11-28T12:54:04.599Z"
-    },
-    {
-      "pc": "Water cooler 360 branco",
-      "p": 199,
-      "tk": [
-        "ninja",
-        "yuki",
-        "360mm",
-        "argb",
-        "controladora"
-      ],
-      "t": "2026-11-28T13:36:56.455Z"
-    },
-    {
       "pc": "Ryzen 7 5700X",
       "p": 899,
       "tk": [
@@ -2511,6 +2487,31 @@
         "120mm"
       ],
       "t": "2026-12-15T17:56:13.232Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 69.99,
+      "tk": [
+        "cooler",
+        "processador",
+        "gamdias",
+        "boreas",
+        "e1",
+        "410"
+      ],
+      "t": "2026-12-15T18:11:01.807Z"
+    },
+    {
+      "pc": "cooler 120mm",
+      "p": 119.99,
+      "tk": [
+        "cooler",
+        "processador",
+        "pcyes",
+        "frost",
+        "pulse"
+      ],
+      "t": "2026-12-15T18:11:01.807Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3264,7 +3265,7 @@
   "cupom|Mercado Livre|BUMELI|10%|999": "2026-12-08T16:00:26.425Z",
   "cupom|Shopee|DEZESPORTE15OFF|R$ 15|89": "2026-12-08T16:45:29.883Z",
   "RAM DDR4 16GB|216": "2026-12-09T01:03:43.106Z",
-  "cooler 120mm|69.99": "2026-12-08T17:51:43.215Z",
+  "cooler 120mm|69.99": "2026-12-15T18:11:01.807Z",
   "cupom|Mercado Livre|MELIUM|15%|159": "2026-12-08T18:00:15.204Z",
   "cupom|Mercado Livre|ETMELI|15%|": "2026-12-08T18:00:57.334Z",
   "cupom|Shopee|GOOGLE10|10%|100": "2026-12-08T18:02:56.413Z",
@@ -3393,7 +3394,7 @@
   "cupom|Mercado Livre|GBMELI|R$ 230|1599": "2026-12-11T18:00:27.574Z",
   "cupom|KaBuM|30NINTENDO||": "2026-12-11T18:17:22.084Z",
   "cupom|Shopee||R$ 20|89": "2026-12-12T03:30:34.956Z",
-  "cooler 120mm|119.99": "2026-12-11T18:25:21.567Z",
+  "cooler 120mm|119.99": "2026-12-15T18:11:01.807Z",
   "cooler 120mm|67.99": "2026-12-11T18:26:27.744Z",
   "cupom|Shopee|LOVI1212|100%|": "2026-12-11T18:29:12.899Z",
   "cupom|KaBuM|TIMESNEWROMAN|15%|": "2026-12-11T18:38:33.036Z",
