@@ -26,7 +26,12 @@
     "techtudoofertas",
     "gpcrpromo",
     "cuponsjersu",
-    "promocoesecuponsglobais"
+    "promocoesecuponsglobais",
+    "ofertasthautec",
+    "xetdaspromocoes",
+    "guigatudo",
+    "cupons_desconto",
+    "gurudaspromos"
   ],
   "buscas": [],
   "pecas": [
@@ -360,6 +365,175 @@
         "pc gamer",
         "notebook",
         "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 Philips QLED",
+      "icone": "📺",
+      "rotulo": "TV 43\" · PHILIPS 43PGQ6921 QLED",
+      "teto": 1250,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "philips|43pgq"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?! *%| *off)|43(s5155|s42|lr6700|pgq|f6000|s5k|a4nv)|p43|ptv43",
+        "qled|43pgq"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 AOC Roku",
+      "icone": "📺",
+      "rotulo": "TV 43\" · AOC 43S5155 ROKU",
+      "teto": 1150,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\baoc\\b|43s5155"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?! *%| *off)|43(s5155|s42|lr6700|pgq|f6000|s5k|a4nv)|p43|ptv43",
+        "43s5155|roku"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 Semp S42 Google TV",
+      "icone": "📺",
+      "rotulo": "TV 43\" · SEMP 43S42 GOOGLE TV",
+      "teto": 1200,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\bsemp\\b|43s42"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?! *%| *off)|43(s5155|s42|lr6700|pgq|f6000|s5k|a4nv)|p43|ptv43",
+        "s42"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 LG R6700 Full HD",
+      "icone": "📺",
+      "rotulo": "TV 43\" · LG 43LR6700 FULL HD",
+      "teto": 1200,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "\\blg\\b|43lr6700"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?! *%| *off)|43(s5155|s42|lr6700|pgq|f6000|s5k|a4nv)|p43|ptv43",
+        "r6700|43lr6700"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor"
+      ]
+    },
+    {
+      "nome": "TV 43 Samsung F6000F",
+      "icone": "📺",
+      "rotulo": "TV 43\" · SAMSUNG 43F6000F FULL HD",
+      "teto": 1300,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "samsung|f6000"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?! *%| *off)|43(s5155|s42|lr6700|pgq|f6000|s5k|a4nv)|p43|ptv43",
+        "f6000"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook"
+      ]
+    },
+    {
+      "nome": "TV 43 Philco Roku Full HD",
+      "icone": "📺",
+      "rotulo": "TV 43\" · PHILCO ROKU FULL HD",
+      "teto": 1100,
+      "piso": 700,
+      "ancora": "smart|\\btv\\b",
+      "tirar": [],
+      "incluir": [
+        "philco|ptv43"
+      ],
+      "exigir": [
+        "\\btv\\b|smart\\s*tv",
+        "\\b43\\s*([\"”“″]|''|pol|p\\b)|\\btv\\b[^\\n]{0,45}\\b43\\b(?! *%| *off)|43(s5155|s42|lr6700|pgq|f6000|s5k|a4nv)|p43|ptv43",
+        "roku|full\\s*hd|fhd"
+      ],
+      "excluir": [
+        "suporte (para|de|articulado|fixo)",
+        "tv\\s*box",
+        "painel para",
+        "\\brack\\b",
+        "controle remoto para",
+        "\\b(32|40|50|55|58|65|75)\\s*([\"”“″]|pol\\b|polegadas)",
+        "pc gamer",
+        "notebook",
+        "monitor",
+        "qled",
+        "p43krb"
       ]
     }
   ],
