@@ -34,7 +34,8 @@
     "gurudaspromos"
   ],
   "buscas": [
-    "HyperX Cloud III"
+    "HyperX Cloud III",
+    "Redragon Arlokks"
   ],
   "pecas": [
     {
@@ -552,6 +553,29 @@
       "exigir": [
         "\\bCloud\\b",
         "\\bIII\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "Redragon Arlokks",
+      "icone": "📦",
+      "rotulo": "REDRAGON ARLOKKS",
+      "teto": 375,
+      "piso": 94,
+      "ancora": "Redragon",
+      "tirar": [],
+      "incluir": [
+        "\\bRedragon\\b"
+      ],
+      "exigir": [
+        "\\bArlokks\\b"
       ],
       "excluir": [
         "pc gamer",
