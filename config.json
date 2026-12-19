@@ -33,7 +33,9 @@
     "cupons_desconto",
     "gurudaspromos"
   ],
-  "buscas": [],
+  "buscas": [
+    "HyperX Cloud III"
+  ],
   "pecas": [
     {
       "nome": "TV 40 TCL S5K QLED",
@@ -534,6 +536,30 @@
         "monitor",
         "qled",
         "p43krb"
+      ]
+    },
+    {
+      "nome": "HyperX Cloud III",
+      "icone": "📦",
+      "rotulo": "HYPERX CLOUD III",
+      "teto": 360,
+      "piso": 90,
+      "ancora": "HyperX",
+      "tirar": [],
+      "incluir": [
+        "\\bHyperX\\b"
+      ],
+      "exigir": [
+        "\\bCloud\\b",
+        "\\bIII\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
       ]
     }
   ],
