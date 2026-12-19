@@ -35,7 +35,8 @@
   ],
   "buscas": [
     "HyperX Cloud III",
-    "Redragon Arlokks"
+    "Redragon Arlokks",
+    "Redragon Dharma 8K"
   ],
   "pecas": [
     {
@@ -576,6 +577,30 @@
       ],
       "exigir": [
         "\\bArlokks\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "Redragon Dharma 8K",
+      "icone": "📦",
+      "rotulo": "REDRAGON DHARMA 8K",
+      "teto": 385,
+      "piso": 96,
+      "ancora": "Redragon",
+      "tirar": [],
+      "incluir": [
+        "\\bRedragon\\b"
+      ],
+      "exigir": [
+        "\\bDharma\\b",
+        "\\b8K\\b"
       ],
       "excluir": [
         "pc gamer",
