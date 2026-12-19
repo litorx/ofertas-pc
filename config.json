@@ -36,7 +36,8 @@
   "buscas": [
     "HyperX Cloud III",
     "Redragon Arlokks",
-    "Redragon Dharma 8K"
+    "Redragon Dharma 8K",
+    "AULA F99"
   ],
   "pecas": [
     {
@@ -601,6 +602,29 @@
       "exigir": [
         "\\bDharma\\b",
         "\\b8K\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "AULA F99",
+      "icone": "📦",
+      "rotulo": "AULA F99",
+      "teto": 340,
+      "piso": 85,
+      "ancora": "AULA",
+      "tirar": [],
+      "incluir": [
+        "\\bAULA\\b"
+      ],
+      "exigir": [
+        "\\bF99\\b"
       ],
       "excluir": [
         "pc gamer",
