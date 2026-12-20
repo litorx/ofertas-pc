@@ -38,7 +38,8 @@
     "Redragon Arlokks",
     "Redragon Dharma 8K",
     "AULA F99",
-    "AULA F99 Pro"
+    "AULA F99 Pro",
+    "AOC AGON G50"
   ],
   "pecas": [
     {
@@ -650,6 +651,30 @@
       "exigir": [
         "\\bF99\\b",
         "\\bPro\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "AOC AGON G50",
+      "icone": "📦",
+      "rotulo": "AOC AGON G50",
+      "teto": 510,
+      "piso": 128,
+      "ancora": "AOC",
+      "tirar": [],
+      "incluir": [
+        "\\bAOC\\b"
+      ],
+      "exigir": [
+        "\\bAGON\\b",
+        "\\bG50\\b"
       ],
       "excluir": [
         "pc gamer",
