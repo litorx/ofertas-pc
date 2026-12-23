@@ -40,7 +40,8 @@
     "AULA F99",
     "AULA F99 Pro",
     "AOC AGON G50",
-    "GameSir Cyclone 2"
+    "GameSir Cyclone 2",
+    "8BitDo Ultimate 2"
   ],
   "pecas": [
     {
@@ -699,6 +700,30 @@
       ],
       "exigir": [
         "\\bCyclone\\b",
+        "\\b2\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "8BitDo Ultimate 2",
+      "icone": "📦",
+      "rotulo": "8BITDO ULTIMATE 2",
+      "teto": 260,
+      "piso": 65,
+      "ancora": "8BitDo",
+      "tirar": [],
+      "incluir": [
+        "\\b8BitDo\\b"
+      ],
+      "exigir": [
+        "\\bUltimate\\b",
         "\\b2\\b"
       ],
       "excluir": [
