@@ -39,7 +39,8 @@
     "Redragon Dharma 8K",
     "AULA F99",
     "AULA F99 Pro",
-    "AOC AGON G50"
+    "AOC AGON G50",
+    "GameSir Cyclone 2"
   ],
   "pecas": [
     {
@@ -675,6 +676,30 @@
       "exigir": [
         "\\bAGON\\b",
         "\\bG50\\b"
+      ],
+      "excluir": [
+        "pc gamer",
+        "pc completo",
+        "computador",
+        "notebook",
+        "laptop",
+        "kit upgrade"
+      ]
+    },
+    {
+      "nome": "GameSir Cyclone 2",
+      "icone": "📦",
+      "rotulo": "GAMESIR CYCLONE 2",
+      "teto": 216,
+      "piso": 54,
+      "ancora": "GameSir",
+      "tirar": [],
+      "incluir": [
+        "\\bGameSir\\b"
+      ],
+      "exigir": [
+        "\\bCyclone\\b",
+        "\\b2\\b"
       ],
       "excluir": [
         "pc gamer",
