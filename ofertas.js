@@ -445,6 +445,18 @@ async function enviarTelegram(textos) {
       const r = spawnSync('node', ['wa-enviar.js', arq], { cwd: __dirname, encoding: 'utf8' });
       console.log(r.stdout.trim()); if (r.status !== 0) { console.error(r.stderr); process.exit(r.status || 1); }
     }
+    // TV e RAM: notificação urgente no celular, uma por oferta (falha aqui não atrapalha o Telegram)
+    if (CANAL === 'telegram') {
+      const celular = require('./celular.js');
+      for (const o of achados.filter((x) => celular.urgente(x.p)).slice(0, 5)) {
+        const link = linkCompra(o), l = loja(o);
+        await celular.publicar({
+          title: o.p.icone + ' ' + real(o.preco) + ' - ' + o.p.nome,
+          message: o.nome + (l ? '\n' + l : '') + (o.cupom.codigos.length ? '\nCupom: ' + o.cupom.codigos.join(' ou ') : ''),
+          ...(/^https?:/.test(link) ? { click: link } : {}),
+        });
+      }
+    }
     const ts = new Date().toISOString();
     achados.forEach((o) => { enviados[chave(o)] = ts; }); // só marca como enviado depois do envio dar certo
     prodAvisados.push(...achados.map((o) => registro(o, ts)));

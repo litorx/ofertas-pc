@@ -6,3 +6,4 @@ tetos de `config.json` e avisa quando aparece uma oferta nova (sem repetir). Rod
 - `config.json`: peças, tetos, janela de tempo e canais públicos lidos.
 - Os comandos do bot (`/teto`, `/add`, `/lista`...) editam o `config.json` por aqui.
 - Nenhum segredo fica neste repositório: tokens ficam nos *secrets* do GitHub.
+- TV e memória RAM também viram notificação urgente no celular (app ntfy). Mande `/celular` ao bot para assinar e testar.

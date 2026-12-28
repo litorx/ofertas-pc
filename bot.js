@@ -91,6 +91,7 @@ const AJUDA = [
   '<code>/por 5</code> — até 5 ofertas por peça na mensagem',
   '',
   '🔧 <b>OUTROS</b>',
+  '/celular — notificação urgente de TV e RAM no celular (e manda um teste)',
   '/agora — busca promoções agora',
   '/desfazer — volta a última mudança',
   '/canais — canais que a nuvem lê (<code>/canal_add nome</code> e <code>/canal_rem nome</code>)',
@@ -146,6 +147,13 @@ const CMD = {
   janela: (c, a) => { const v = parseInt(a, 10); if (!(v >= 1 && v <= 168)) return { texto: 'Use: <code>/janela horas</code> (1 a 168)' }; const antes = c.maxIdadeHoras; c.maxIdadeHoras = v; return { texto: '🕒 Janela: ' + antes + 'h → <b>' + v + 'h</b>', mudou: 'janela ' + v }; },
   margem: (c, a) => { const v = parseValor(String(a).replace('%', '')); if (isNaN(v) || v > 30) return { texto: 'Use: <code>/margem %</code> (0 a 30), ex.: <code>/margem 5</code>' }; const antes = Math.round(c.margem * 100); c.margem = v / 100; return { texto: '📐 Margem: ' + antes + '% → <b>' + v + '%</b>', mudou: 'margem ' + v }; },
   por: (c, a) => { const v = parseInt(a, 10); if (!(v >= 1 && v <= 10)) return { texto: 'Use: <code>/por n</code> (1 a 10)' }; c.porPeca = v; return { texto: '🔢 Agora mostro até <b>' + v + '</b> ofertas por peça.', mudou: 'por ' + v }; },
+  celular: async () => {
+    const celular = require('./celular.js');
+    const t = celular.topico();
+    if (!t) return { texto: 'Este comando só funciona na nuvem.' };
+    const foi = await celular.publicar({ title: '✅ Teste do bot de promoções', message: 'Se apitou, está pronto. Promo de TV e RAM vai chegar assim.' });
+    return { texto: ['📲 <b>Notificação no celular</b>', '1. Instale o app <b>ntfy</b> (Play Store ou App Store)', '2. No app, toque em + e assine este tópico:', '<code>' + t + '</code>', '3. Mande /celular de novo para testar', '', foi ? 'Acabei de mandar um teste.' : '⚠️ Não consegui mandar o teste agora. Tente de novo em instantes.', 'Não compartilhe o nome do tópico.'].join('\n') };
+  },
   canais: (c) => ({ texto: '📡 <b>Canais públicos lidos pela nuvem</b>\n' + (c.canaisPublicos || []).map((x) => '• ' + esc(x)).join('\n') }),
   canal_add: async (c, a) => {
     const n = (a || '').trim().replace(/^@|^https?:\/\/t\.me\/(s\/)?/i, '').replace(/\/.*$/, '');
@@ -259,7 +267,7 @@ async function main() {
     ['add', 'Adicionar um produto'], ['remover', 'Apagar um produto'], ['pausar', 'Parar de avisar uma peça'], ['ativar', 'Voltar a avisar uma peça'],
     ['excluir', 'Ignorar promos com uma palavra'], ['janela', 'Só ofertas das últimas X horas'], ['margem', 'Aceitar X% acima do teto'],
     ['por', 'Quantas ofertas por peça'], ['agora', 'Buscar promoções agora'], ['desfazer', 'Voltar a última mudança'],
-    ['canais', 'Canais que a nuvem lê'], ['canal_add', 'Adicionar canal'], ['canal_rem', 'Remover canal'],
+    ['celular', 'Notificação urgente no celular'], ['canais', 'Canais que a nuvem lê'], ['canal_add', 'Adicionar canal'], ['canal_rem', 'Remover canal'],
   ].map(([command, description]) => ({ command, description })) });
   console.log(new Date().toISOString(), 'bot no ar; chats permitidos:', PERMITIDOS.join(','));
   for (;;) {

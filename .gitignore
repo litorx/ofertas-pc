@@ -11,6 +11,7 @@
 !bot.js
 !ciclo.js
 !carregar-config.js
+!celular.js
 !.github/workflows/ofertas.yml
 !.github/workflows/vigia.yml
 !estado/*.json
