@@ -26,6 +26,7 @@ function parseValor(s) {
   const n = Number(s);
   return isFinite(n) && n > 0 ? n : NaN;
 }
+const semChave = (t) => t.replace(/^(\/celular(?:@\w+)?)\s[\s\S]*/i, '$1 ***');
 const ler = () => JSON.parse(fs.readFileSync(CFG, 'utf8'));
 function salvar(c) {
   fs.copyFileSync(CFG, path.join(HIST, Date.now() + '.json')); // para o /desfazer
@@ -91,7 +92,7 @@ const AJUDA = [
   '<code>/por 5</code> — até 5 ofertas por peça na mensagem',
   '',
   '🔧 <b>OUTROS</b>',
-  '/celular — notificação urgente de TV e RAM no celular (e manda um teste)',
+  '/celular — alerta crítico de TV e RAM no iPhone (e manda um teste)',
   '/agora — busca promoções agora',
   '/desfazer — volta a última mudança',
   '/canais — canais que a nuvem lê (<code>/canal_add nome</code> e <code>/canal_rem nome</code>)',
@@ -147,12 +148,19 @@ const CMD = {
   janela: (c, a) => { const v = parseInt(a, 10); if (!(v >= 1 && v <= 168)) return { texto: 'Use: <code>/janela horas</code> (1 a 168)' }; const antes = c.maxIdadeHoras; c.maxIdadeHoras = v; return { texto: '🕒 Janela: ' + antes + 'h → <b>' + v + 'h</b>', mudou: 'janela ' + v }; },
   margem: (c, a) => { const v = parseValor(String(a).replace('%', '')); if (isNaN(v) || v > 30) return { texto: 'Use: <code>/margem %</code> (0 a 30), ex.: <code>/margem 5</code>' }; const antes = Math.round(c.margem * 100); c.margem = v / 100; return { texto: '📐 Margem: ' + antes + '% → <b>' + v + '%</b>', mudou: 'margem ' + v }; },
   por: (c, a) => { const v = parseInt(a, 10); if (!(v >= 1 && v <= 10)) return { texto: 'Use: <code>/por n</code> (1 a 10)' }; c.porPeca = v; return { texto: '🔢 Agora mostro até <b>' + v + '</b> ofertas por peça.', mudou: 'por ' + v }; },
-  celular: async () => {
+  celular: async (c, a) => {
     const celular = require('./celular.js');
-    const t = celular.topico();
-    if (!t) return { texto: 'Este comando só funciona na nuvem.' };
-    const foi = await celular.publicar({ title: '✅ Teste do bot de promoções', message: 'Se apitou, está pronto. Promo de TV e RAM vai chegar assim.' });
-    return { texto: ['📲 <b>Notificação no celular</b>', '1. Instale o app <b>ntfy</b> (Play Store ou App Store)', '2. No app, toque em + e assine este tópico:', '<code>' + t + '</code>', '3. Mande /celular de novo para testar', '', foi ? 'Acabei de mandar um teste.' : '⚠️ Não consegui mandar o teste agora. Tente de novo em instantes.', 'Não compartilhe o nome do tópico.'].join('\n') };
+    if (!process.env.TG_BOT_TOKEN) return { texto: 'Este comando só funciona na nuvem.' };
+    const teste = () => celular.publicar({ title: '✅ Teste do bot de promoções', body: 'Se tocou, está pronto. Promo de TV e RAM vai chegar assim.' }, c);
+    if (a) {
+      const chave = celular.lerChave(a);
+      if (!chave) return { texto: 'Não reconheci. Copie o endereço que o app Bark mostra: <code>/celular https://api.day.app/SUACHAVE/</code>' };
+      c.celular = celular.cifrar(chave);
+    } else if (!c.celular) {
+      return { texto: ['📲 <b>Alerta crítico no iPhone</b>', '1. Instale o app <b>Bark</b> (App Store) e permita as notificações', '2. Copie o endereço de teste que o app mostra', '3. Me mande aqui no privado: <code>/celular</code> + o endereço'].join('\n') };
+    }
+    const foi = await teste();
+    return { texto: (a ? '📲 iPhone cadastrado. ' : '') + (foi ? 'Mandei um alerta de teste.' : '⚠️ O Bark recusou o teste. Confira o endereço e mande /celular de novo.'), mudou: a ? 'celular' : undefined };
   },
   canais: (c) => ({ texto: '📡 <b>Canais públicos lidos pela nuvem</b>\n' + (c.canaisPublicos || []).map((x) => '• ' + esc(x)).join('\n') }),
   canal_add: async (c, a) => {
@@ -267,7 +275,7 @@ async function main() {
     ['add', 'Adicionar um produto'], ['remover', 'Apagar um produto'], ['pausar', 'Parar de avisar uma peça'], ['ativar', 'Voltar a avisar uma peça'],
     ['excluir', 'Ignorar promos com uma palavra'], ['janela', 'Só ofertas das últimas X horas'], ['margem', 'Aceitar X% acima do teto'],
     ['por', 'Quantas ofertas por peça'], ['agora', 'Buscar promoções agora'], ['desfazer', 'Voltar a última mudança'],
-    ['celular', 'Notificação urgente no celular'], ['canais', 'Canais que a nuvem lê'], ['canal_add', 'Adicionar canal'], ['canal_rem', 'Remover canal'],
+    ['celular', 'Alerta crítico no iPhone'], ['canais', 'Canais que a nuvem lê'], ['canal_add', 'Adicionar canal'], ['canal_rem', 'Remover canal'],
   ].map(([command, description]) => ({ command, description })) });
   console.log(new Date().toISOString(), 'bot no ar; chats permitidos:', PERMITIDOS.join(','));
   for (;;) {
@@ -280,7 +288,7 @@ async function main() {
         if (!PERMITIDOS.includes(msg.chat.id)) { console.log('ignorado: chat', msg.chat.id); continue; } // só o grupo e o seu privado
         const quem = (msg.from && (msg.from.first_name || msg.from.username)) || 'alguém';
         let r; try { r = await executar(msg.text, quem); } catch (e) { console.error(e); r = { texto: '❌ Deu erro: ' + esc(e.message || e) }; }
-        if (r) { console.log(new Date().toISOString(), quem + ':', msg.text.slice(0, 80)); await api('sendMessage', { chat_id: msg.chat.id, text: r.texto, parse_mode: 'HTML', disable_web_page_preview: true, reply_to_message_id: msg.message_id, allow_sending_without_reply: true }); }
+        if (r) { console.log(new Date().toISOString(), quem + ':', semChave(msg.text).slice(0, 80)); await api('sendMessage', { chat_id: msg.chat.id, text: r.texto, parse_mode: 'HTML', disable_web_page_preview: true, reply_to_message_id: msg.message_id, allow_sending_without_reply: true }); }
       }
     } catch (e) { console.error('erro no loop:', e.message || e); await new Promise((r) => setTimeout(r, 8000)); }
   }
@@ -302,7 +310,7 @@ async function umaVez() {
     if (!PERMITIDOS.includes(msg.chat.id)) { console.log('bot: ignorado chat', msg.chat.id); continue; }
     const quem = (msg.from && (msg.from.first_name || msg.from.username)) || 'alguém';
     let r; try { r = await executar(msg.text, quem); } catch (e) { console.error(e); r = { texto: '❌ Deu erro: ' + esc(e.message || e) }; }
-    if (r) { console.log('bot:', quem, msg.text.slice(0, 60)); await api('sendMessage', { chat_id: msg.chat.id, text: r.texto, parse_mode: 'HTML', disable_web_page_preview: true, reply_to_message_id: msg.message_id, allow_sending_without_reply: true }); }
+    if (r) { console.log('bot:', quem, semChave(msg.text).slice(0, 60)); await api('sendMessage', { chat_id: msg.chat.id, text: r.texto, parse_mode: 'HTML', disable_web_page_preview: true, reply_to_message_id: msg.message_id, allow_sending_without_reply: true }); }
   }
 }
 
