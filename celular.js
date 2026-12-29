@@ -31,6 +31,13 @@ function lerAcesso(s) {
 // só TV e RAM apitam; "urgente": true/false na peça do config.json força um lado ou outro
 const urgente = (p) => p.urgente ?? /^(tv|ram|mem[oó]ria)\b/i.test(p.nome);
 
+// o alarme só toca das 10h às 23h de Brasília (config.json > celularHoras muda); fora disso a promo fica só no Telegram
+function noHorario(cfg, data = new Date()) {
+  const [de, ate] = cfg.celularHoras || [10, 23];
+  const h = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Sao_Paulo', hour: '2-digit', hourCycle: 'h23' }).format(data));
+  return h >= de && h < ate;
+}
+
 // devolve { ok, alarme }: alarme = false quando o tópico está sem a opção "critical" ligada no app
 async function publicar(aviso, cfg) {
   const [topic, token] = (cfg.celular && segredo() ? decifrar(cfg.celular) : '').split(' ');
@@ -47,4 +54,4 @@ async function publicar(aviso, cfg) {
   } catch (e) { console.error('celular: falhou:', e.name); return { ok: false }; }
 }
 
-module.exports = { cifrar, lerAcesso, urgente, publicar };
+module.exports = { cifrar, lerAcesso, urgente, noHorario, publicar };

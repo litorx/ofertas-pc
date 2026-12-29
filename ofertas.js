@@ -448,7 +448,7 @@ async function enviarTelegram(textos) {
     // TV e RAM: notificação urgente no celular, uma por oferta (falha aqui não atrapalha o Telegram)
     if (CANAL === 'telegram') {
       const celular = require('./celular.js');
-      for (const o of achados.filter((x) => celular.urgente(x.p)).slice(0, 5)) {
+      for (const o of (celular.noHorario(cfg) ? achados.filter((x) => celular.urgente(x.p)) : []).slice(0, 5)) {
         const link = linkCompra(o), l = loja(o);
         await celular.publicar({
           title: o.p.icone + ' ' + real(o.preco) + ' - ' + o.p.nome,
