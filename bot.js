@@ -92,7 +92,7 @@ const AJUDA = [
   '<code>/por 5</code> — até 5 ofertas por peça na mensagem',
   '',
   '🔧 <b>OUTROS</b>',
-  '/celular — alerta crítico de TV e RAM no iPhone (e manda um teste)',
+  '/celular — alarme de TV e RAM no iPhone (e manda um teste)',
   '/agora — busca promoções agora',
   '/desfazer — volta a última mudança',
   '/canais — canais que a nuvem lê (<code>/canal_add nome</code> e <code>/canal_rem nome</code>)',
@@ -151,16 +151,18 @@ const CMD = {
   celular: async (c, a) => {
     const celular = require('./celular.js');
     if (!process.env.TG_BOT_TOKEN) return { texto: 'Este comando só funciona na nuvem.' };
-    const teste = () => celular.publicar({ title: '✅ Teste do bot de promoções', body: 'Se tocou, está pronto. Promo de TV e RAM vai chegar assim.' }, c);
     if (a) {
-      const chave = celular.lerChave(a);
-      if (!chave) return { texto: 'Não reconheci. Copie o endereço que o app Bark mostra: <code>/celular https://api.day.app/SUACHAVE/</code>' };
-      c.celular = celular.cifrar(chave);
+      const acesso = celular.lerAcesso(a);
+      if (!acesso) return { texto: 'Não reconheci. No Crit Alarm, copie o comando curl do tópico (tem o endereço e o token tk_...) e mande <code>/celular</code> + o que copiou.' };
+      c.celular = celular.cifrar(acesso);
     } else if (!c.celular) {
-      return { texto: ['📲 <b>Alerta crítico no iPhone</b>', '1. Instale o app <b>Bark</b> (App Store) e permita as notificações', '2. Copie o endereço de teste que o app mostra', '3. Me mande aqui no privado: <code>/celular</code> + o endereço'].join('\n') };
+      return { texto: ['📲 <b>Alarme no iPhone</b>', '1. Instale o app <b>Crit Alarm</b> e permita alarmes e notificações', '2. Crie um tópico e ligue a opção <b>critical</b> dele', '3. Copie o comando curl do tópico', '4. Me mande aqui no privado: <code>/celular</code> + o que copiou'].join('\n') };
     }
-    const foi = await teste();
-    return { texto: (a ? '📲 iPhone cadastrado. ' : '') + (foi ? 'Mandei um alerta de teste.' : '⚠️ O Bark recusou o teste. Confira o endereço e mande /celular de novo.'), mudou: a ? 'celular' : undefined };
+    const r = await celular.publicar({ title: 'Teste do bot de promoções', message: 'Se tocou, está pronto. Promo de TV e RAM vai chegar assim.' }, c);
+    const res = !r.ok ? '⚠️ O Crit Alarm recusou o teste. Confira o que copiou e mande /celular de novo.'
+      : r.alarme ? 'Mandei um alarme de teste. Confirme no app para parar de tocar.'
+        : '⚠️ Chegou só como notificação: ligue a opção <b>critical</b> no tópico, dentro do app, e mande /celular de novo.';
+    return { texto: (a ? '📲 iPhone cadastrado. ' : '') + res, mudou: a ? 'celular' : undefined };
   },
   canais: (c) => ({ texto: '📡 <b>Canais públicos lidos pela nuvem</b>\n' + (c.canaisPublicos || []).map((x) => '• ' + esc(x)).join('\n') }),
   canal_add: async (c, a) => {
@@ -275,7 +277,7 @@ async function main() {
     ['add', 'Adicionar um produto'], ['remover', 'Apagar um produto'], ['pausar', 'Parar de avisar uma peça'], ['ativar', 'Voltar a avisar uma peça'],
     ['excluir', 'Ignorar promos com uma palavra'], ['janela', 'Só ofertas das últimas X horas'], ['margem', 'Aceitar X% acima do teto'],
     ['por', 'Quantas ofertas por peça'], ['agora', 'Buscar promoções agora'], ['desfazer', 'Voltar a última mudança'],
-    ['celular', 'Alerta crítico no iPhone'], ['canais', 'Canais que a nuvem lê'], ['canal_add', 'Adicionar canal'], ['canal_rem', 'Remover canal'],
+    ['celular', 'Alarme no iPhone'], ['canais', 'Canais que a nuvem lê'], ['canal_add', 'Adicionar canal'], ['canal_rem', 'Remover canal'],
   ].map(([command, description]) => ({ command, description })) });
   console.log(new Date().toISOString(), 'bot no ar; chats permitidos:', PERMITIDOS.join(','));
   for (;;) {

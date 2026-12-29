@@ -1,11 +1,11 @@
-// Alerta CRÍTICO no iPhone (app Bark) para promo de TV e de memória RAM: toca mesmo no silencioso e no Foco.
-// Configuração: no Telegram, /celular <endereço que o app Bark mostra>. A chave do aparelho fica cifrada no
-// config.json (o repositório é público); só quem tem o token do bot, que é um secret, consegue ler.
+// Alarme no iPhone (app Crit Alarm) para promo de TV e de memória RAM: toca até você confirmar no app.
+// Configuração: no Telegram, /celular + o comando curl que o app mostra no tópico (ou "tópico tk_..."). Endereço e
+// token ficam cifrados no config.json (o repositório é público); só quem tem o token do bot, que é um secret, lê.
 const crypto = require('crypto');
 
 const segredo = () => {
   const tok = (process.env.TG_BOT_TOKEN || '').trim();
-  return tok ? crypto.createHmac('sha256', tok).update('bark').digest() : null;
+  return tok ? crypto.createHmac('sha256', tok).update('critalarm').digest() : null;
 };
 function cifrar(txt) {
   const iv = crypto.randomBytes(12), c = crypto.createCipheriv('aes-256-gcm', segredo(), iv);
@@ -20,25 +20,31 @@ function decifrar(b64) {
   } catch { return ''; }
 }
 
-// aceita "https://api.day.app/CHAVE/qualquer texto" (como o app mostra) ou só a CHAVE
-const lerChave = (s) => (/^(?:https?:\/\/api\.day\.app\/)?([A-Za-z0-9]{16,40})(?:\/.*)?$/i.exec((s || '').trim()) || [])[1] || '';
+// aceita o comando curl inteiro copiado do app, ou só "tópico tk_..."
+function lerAcesso(s) {
+  s = String(s || '');
+  const token = (/\btk_[A-Za-z0-9_-]+/.exec(s) || [])[0];
+  const topic = (/critalarm\.app\/([-_A-Za-z0-9]{1,64})/i.exec(s) || /^\s*([-_A-Za-z0-9]{1,64})\s+tk_/.exec(s) || [])[1];
+  return token && topic ? topic + ' ' + token : '';
+}
 
 // só TV e RAM apitam; "urgente": true/false na peça do config.json força um lado ou outro
 const urgente = (p) => p.urgente ?? /^(tv|ram|mem[oó]ria)\b/i.test(p.nome);
 
+// devolve { ok, alarme }: alarme = false quando o tópico está sem a opção "critical" ligada no app
 async function publicar(aviso, cfg) {
-  const device_key = cfg.celular && segredo() ? decifrar(cfg.celular) : '';
-  if (!device_key) return false;
+  const [topic, token] = (cfg.celular && segredo() ? decifrar(cfg.celular) : '').split(' ');
+  if (!token) return { ok: false };
   try {
-    const r = await fetch('https://api.day.app/push', {
-      method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' },
-      // critical = fura silencioso e Foco; call = repete o som por 30 s; volume de 0 a 10
-      body: JSON.stringify({ device_key, level: 'critical', volume: 8, call: '1', sound: 'alarm', group: 'ofertas', ...aviso }),
+    const r = await fetch('https://api.critalarm.app/', {
+      method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + token },
+      body: JSON.stringify({ topic, priority: 5, ...aviso }),
       signal: AbortSignal.timeout(8000),
     });
-    if (!r.ok) console.error('celular: Bark respondeu HTTP ' + r.status); // o log é público: nunca imprimir a chave
-    return r.ok;
-  } catch (e) { console.error('celular: falhou:', e.name); return false; }
+    if (!r.ok) { console.error('celular: Crit Alarm respondeu HTTP ' + r.status); return { ok: false }; } // o log é público: nunca imprimir tópico/token
+    const j = await r.json().catch(() => ({}));
+    return { ok: true, alarme: !!j.incident_id };
+  } catch (e) { console.error('celular: falhou:', e.name); return { ok: false }; }
 }
 
-module.exports = { cifrar, lerChave, urgente, publicar };
+module.exports = { cifrar, lerAcesso, urgente, publicar };

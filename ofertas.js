@@ -452,8 +452,8 @@ async function enviarTelegram(textos) {
         const link = linkCompra(o), l = loja(o);
         await celular.publicar({
           title: o.p.icone + ' ' + real(o.preco) + ' - ' + o.p.nome,
-          body: o.nome + (l ? '\n' + l : '') + (o.cupom.codigos.length ? '\nCupom: ' + o.cupom.codigos.join(' ou ') : ''),
-          ...(/^https?:/.test(link) ? { url: link } : {}),
+          message: o.nome + (l ? '\n' + l : '') + (o.cupom.codigos.length ? '\nCupom: ' + o.cupom.codigos.join(' ou ') : ''),
+          ...(/^https?:/.test(link) ? { click: link } : {}),
         }, cfg);
       }
     }
