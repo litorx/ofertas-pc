@@ -8,18 +8,6 @@
   "_prod": [
     {
       "pc": "SSD SATA 512GB",
-      "p": 276,
-      "tk": [
-        "netac",
-        "512gb",
-        "somente",
-        "no",
-        "app"
-      ],
-      "t": "2026-11-30T17:03:33.508Z"
-    },
-    {
-      "pc": "SSD SATA 512GB",
       "p": 258,
       "tk": [
         "netac",
@@ -2581,6 +2569,18 @@
         "switch"
       ],
       "t": "2027-01-01T11:22:13.013Z"
+    },
+    {
+      "pc": "8BitDo Ultimate 2",
+      "p": 222,
+      "tk": [
+        "8bitdo",
+        "ultimate",
+        "pc",
+        "android",
+        "joysticks"
+      ],
+      "t": "2027-01-01T11:30:51.492Z"
     }
   ],
   "Placa-mãe B550 / B550M|599": "2026-11-25T12:39:33.378Z",
@@ -3628,6 +3628,6 @@
   "TV 43 Samsung F6000F|1569": "2026-12-30T23:59:26.749Z",
   "TV 43 Philco Roku Full HD|1115": "2027-01-01T11:18:37.751Z",
   "GameSir Cyclone 2|194": "2027-01-01T11:22:13.013Z",
-  "8BitDo Ultimate 2|222": "2027-01-01T03:30:46.688Z",
+  "8BitDo Ultimate 2|222": "2027-01-01T11:30:51.492Z",
   "8BitDo Ultimate 2|207": "2027-01-01T03:32:52.994Z"
 }
